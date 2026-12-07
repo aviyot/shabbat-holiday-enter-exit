@@ -12,3 +12,14 @@ export interface ShabatEnteExit {
   Hayfa_in: string;
   Hayfa_out: string;
 }
+
+export interface IsraeliCity {
+  geonameId: number;
+  displayName: string;
+  searchNames: string[];
+}
+
+export interface IsraeliCityTimes {
+  enter: string;
+  exit: string;
+}

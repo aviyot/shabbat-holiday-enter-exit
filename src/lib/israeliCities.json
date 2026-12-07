@@ -1,0 +1,4019 @@
+[
+  {
+    "geonameId": 295772,
+    "displayName": "אבו גוש",
+    "searchNames": [
+      "Abū Ghaush",
+      "Abu Ghaush",
+      "אבו גוש",
+      "אבו ע’וש"
+    ]
+  },
+  {
+    "geonameId": 295765,
+    "displayName": "אבו סנן",
+    "searchNames": [
+      "Abū Sinān",
+      "Abu Sinan",
+      "אַבּוּ סְנָן",
+      "אבו סנן"
+    ]
+  },
+  {
+    "geonameId": 295721,
+    "displayName": "עכו",
+    "searchNames": [
+      "Acre",
+      "עכו"
+    ]
+  },
+  {
+    "geonameId": 295743,
+    "displayName": "אפיקים",
+    "searchNames": [
+      "Afiqim",
+      "אֲפִיקִים",
+      "אפיקים"
+    ]
+  },
+  {
+    "geonameId": 173550,
+    "displayName": "אל בטיחה",
+    "searchNames": [
+      "Al Buţayḩah",
+      "Al Butayhah"
+    ]
+  },
+  {
+    "geonameId": 173601,
+    "displayName": "אל חושניה",
+    "searchNames": [
+      "Al Khushnīyah",
+      "Al Khushniyah"
+    ]
+  },
+  {
+    "geonameId": 295411,
+    "displayName": "אל-ביענה",
+    "searchNames": [
+      "Al-Bi‘na",
+      "Al-Bi'na",
+      "אל-ביענה",
+      "בענה"
+    ]
+  },
+  {
+    "geonameId": 12156432,
+    "displayName": "אל סייד",
+    "searchNames": [
+      "AlSayid Tribe",
+      "אל סייד"
+    ]
+  },
+  {
+    "geonameId": 8265539,
+    "displayName": "אלון הגליל",
+    "searchNames": [
+      "Allon HaGalil",
+      "אלון הגליל"
+    ]
+  },
+  {
+    "geonameId": 295174,
+    "displayName": "ריינה",
+    "searchNames": [
+      "Ar Rayna",
+      "א רינה",
+      "ריינה"
+    ]
+  },
+  {
+    "geonameId": 295657,
+    "displayName": "ערד",
+    "searchNames": [
+      "Arad",
+      "עֲרָד",
+      "ערד"
+    ]
+  },
+  {
+    "geonameId": 8199394,
+    "displayName": "אריאל",
+    "searchNames": [
+      "Ariel",
+      "אריאל"
+    ]
+  },
+  {
+    "geonameId": 295613,
+    "displayName": "עתלית",
+    "searchNames": [
+      "Atlit",
+      "עתלית"
+    ]
+  },
+  {
+    "geonameId": 295587,
+    "displayName": "אילת השחר",
+    "searchNames": [
+      "Ayyelet HaShaẖar",
+      "Ayyelet HaShahar",
+      "אילת השחר"
+    ]
+  },
+  {
+    "geonameId": 295584,
+    "displayName": "אזור",
+    "searchNames": [
+      "Azor",
+      "אזור"
+    ]
+  },
+  {
+    "geonameId": 295728,
+    "displayName": "אחיסמך",
+    "searchNames": [
+      "Aẖisamakh",
+      "Ahisamakh",
+      "אחיסמך"
+    ]
+  },
+  {
+    "geonameId": 295727,
+    "displayName": "אחיטוב",
+    "searchNames": [
+      "Aẖituv",
+      "Ahituv",
+      "אחיטוב"
+    ]
+  },
+  {
+    "geonameId": 295730,
+    "displayName": "אחיעזר",
+    "searchNames": [
+      "Aẖi‘ezer",
+      "Ahi'ezer",
+      "אחיעזר"
+    ]
+  },
+  {
+    "geonameId": 8139973,
+    "displayName": "אחוזת ברק",
+    "searchNames": [
+      "Aẖuzzat Baraq",
+      "Ahuzzat Baraq",
+      "אחוזת ברק",
+      "אחזת ברק"
+    ]
+  },
+  {
+    "geonameId": 8309435,
+    "displayName": "בר יוחאי",
+    "searchNames": [
+      "Bar Yoẖay",
+      "Bar Yohay",
+      "בַּר יוֹחַאי",
+      "בר יוחאי"
+    ]
+  },
+  {
+    "geonameId": 295565,
+    "displayName": "ברקת",
+    "searchNames": [
+      "Bareqet",
+      "בַּרֶקֶת",
+      "ברקת"
+    ]
+  },
+  {
+    "geonameId": 12156812,
+    "displayName": "בסמה",
+    "searchNames": [
+      "Basma",
+      "בסמה",
+      "בסמ\\ה"
+    ]
+  },
+  {
+    "geonameId": 295553,
+    "displayName": "בסמת טבעון",
+    "searchNames": [
+      "Basmat Ṭab‘ūn",
+      "Basmat Tab'un",
+      "בסמת טבעון"
+    ]
+  },
+  {
+    "geonameId": 8141252,
+    "displayName": "בת חפר",
+    "searchNames": [
+      "Bat H̱efer",
+      "Bat Hefer",
+      "בַּת חֵפֶר",
+      "בת חפר"
+    ]
+  },
+  {
+    "geonameId": 295548,
+    "displayName": "בת ים",
+    "searchNames": [
+      "Bat Yam",
+      "בת ים"
+    ]
+  },
+  {
+    "geonameId": 295576,
+    "displayName": "בחן",
+    "searchNames": [
+      "Baẖan",
+      "Bahan",
+      "בַּחַן",
+      "בחן"
+    ]
+  },
+  {
+    "geonameId": 12031827,
+    "displayName": "באר גנים",
+    "searchNames": [
+      "Be'er Ganim",
+      "באר גנים"
+    ]
+  },
+  {
+    "geonameId": 8199387,
+    "displayName": "בית חורון",
+    "searchNames": [
+      "Beit Horon",
+      "בֵּית חוֹרוֹן",
+      "בית חורון"
+    ]
+  },
+  {
+    "geonameId": 295523,
+    "displayName": "בית ג'ן",
+    "searchNames": [
+      "Beit Jann",
+      "בית ג’ן"
+    ]
+  },
+  {
+    "geonameId": 295504,
+    "displayName": "בן זכאי",
+    "searchNames": [
+      "Ben Zakkay",
+      "בֶּן זַכַּאי",
+      "בן זכאי"
+    ]
+  },
+  {
+    "geonameId": 295497,
+    "displayName": "ברכיה",
+    "searchNames": [
+      "Berekhya",
+      "בֶּרֶכְיָה",
+      "ברכיה"
+    ]
+  },
+  {
+    "geonameId": 295492,
+    "displayName": "ברור חיל",
+    "searchNames": [
+      "Beror H̱ayil",
+      "Beror Hayil",
+      "בְּרוֹר חַיִל",
+      "ברור חיל"
+    ]
+  },
+  {
+    "geonameId": 295484,
+    "displayName": "בית אלפא",
+    "searchNames": [
+      "Bet Alfa",
+      "בית אלפא"
+    ]
+  },
+  {
+    "geonameId": 295475,
+    "displayName": "בית דגן",
+    "searchNames": [
+      "Bet Dagan",
+      "בית דגן"
+    ]
+  },
+  {
+    "geonameId": 295473,
+    "displayName": "בית אלעזרי",
+    "searchNames": [
+      "Bet El‘azari",
+      "Bet El'azari",
+      "בית אלעזרי"
+    ]
+  },
+  {
+    "geonameId": 295464,
+    "displayName": "בית הגדי",
+    "searchNames": [
+      "Bet HaGaddi",
+      "בית הגדי"
+    ]
+  },
+  {
+    "geonameId": 295458,
+    "displayName": "בית השיטה",
+    "searchNames": [
+      "Bet HaShitta",
+      "בית השטה",
+      "בית השיטה"
+    ]
+  },
+  {
+    "geonameId": 390265,
+    "displayName": "בית חשמונאי",
+    "searchNames": [
+      "Bet H̱ashmonay",
+      "Bet Hashmonay",
+      "בית השמונאי",
+      "בית חשמונאי"
+    ]
+  },
+  {
+    "geonameId": 295455,
+    "displayName": "בית חלקיה",
+    "searchNames": [
+      "Bet H̱ilqiyya",
+      "Bet Hilqiyya",
+      "בית חלקיה"
+    ]
+  },
+  {
+    "geonameId": 295439,
+    "displayName": "בית קמה",
+    "searchNames": [
+      "Bet Qama",
+      "בית קמה"
+    ]
+  },
+  {
+    "geonameId": 295432,
+    "displayName": "בית שמש",
+    "searchNames": [
+      "Bet Shemesh",
+      "בית שמש"
+    ]
+  },
+  {
+    "geonameId": 295435,
+    "displayName": "בית שאן",
+    "searchNames": [
+      "Bet She’an",
+      "Bet She'an",
+      "בית שאן"
+    ]
+  },
+  {
+    "geonameId": 295425,
+    "displayName": "בית יהושע",
+    "searchNames": [
+      "Bet Yehoshua‘",
+      "Bet Yehoshua'",
+      "בית יהושע"
+    ]
+  },
+  {
+    "geonameId": 295424,
+    "displayName": "בית יצחק",
+    "searchNames": [
+      "Bet Yitsẖaq",
+      "BetYitshaq",
+      "בית יצחק"
+    ]
+  },
+  {
+    "geonameId": 293580,
+    "displayName": "בית יצחק שער חפר",
+    "searchNames": [
+      "Bet Yitsẖaq Sha’ar H̱efer",
+      "Bet Yitshaq Sha'ar Hefer",
+      "בית יצחק שער חפר"
+    ]
+  },
+  {
+    "geonameId": 295421,
+    "displayName": "בית זית",
+    "searchNames": [
+      "Bet Zayit",
+      "בית זית"
+    ]
+  },
+  {
+    "geonameId": 295480,
+    "displayName": "בית עריף",
+    "searchNames": [
+      "Bet ‘Arif",
+      "Bet 'Arif",
+      "בֵּית עָרִיף",
+      "בית עריף"
+    ]
+  },
+  {
+    "geonameId": 295471,
+    "displayName": "בית עזרא",
+    "searchNames": [
+      "Bet ‘Ezra",
+      "Bet 'Ezra",
+      "בֵּית עֶזְרָא",
+      "בית עזרא"
+    ]
+  },
+  {
+    "geonameId": 295536,
+    "displayName": "באר אורה",
+    "searchNames": [
+      "Be’er Ora",
+      "Be'er Ora",
+      "בְּאֵר אוֹרָה",
+      "באר אורה"
+    ]
+  },
+  {
+    "geonameId": 293009,
+    "displayName": "באר טוביה",
+    "searchNames": [
+      "Be’er Toviyya",
+      "Be'er Toviyya",
+      "באר טוביה"
+    ]
+  },
+  {
+    "geonameId": 295525,
+    "displayName": "באר יעקב",
+    "searchNames": [
+      "Be’er Ya‘aqov",
+      "Be'er Ya'aqov",
+      "באר יעקב"
+    ]
+  },
+  {
+    "geonameId": 295538,
+    "displayName": "בארי",
+    "searchNames": [
+      "Be’eri",
+      "Be'eri",
+      "בארי"
+    ]
+  },
+  {
+    "geonameId": 295535,
+    "displayName": "בארותיים",
+    "searchNames": [
+      "Be’erotayim",
+      "Be'erotayim",
+      "בְּאֵרוֹתַיִם",
+      "בארותיים",
+      "בארותים"
+    ]
+  },
+  {
+    "geonameId": 12156557,
+    "displayName": "בנימינה-גבעת עדה",
+    "searchNames": [
+      "Binyamina-Giv'at Ada",
+      "בִּנְיָמִינָה-גִּבְעַת עָדָה",
+      "בנימינה-גבעת עדה"
+    ]
+  },
+  {
+    "geonameId": 295410,
+    "displayName": "בנימינה-גבעת עדה",
+    "searchNames": [
+      "Binyamina-Giv‘at ‘Ada",
+      "Binyamina-Giv'at 'Ada",
+      "בנימינה",
+      "בנימינה-גבעת עדה"
+    ]
+  },
+  {
+    "geonameId": 12156436,
+    "displayName": "ביר הדאג'",
+    "searchNames": [
+      "Bir Hadaj",
+      "ביר הדאג'"
+    ]
+  },
+  {
+    "geonameId": 295395,
+    "displayName": "ביצרון",
+    "searchNames": [
+      "Biẕẕaron",
+      "Bizzaron",
+      "ביצרון",
+      "בצרון"
+    ]
+  },
+  {
+    "geonameId": 295512,
+    "displayName": "בני דרום",
+    "searchNames": [
+      "Bne Darom",
+      "בני דרום"
+    ]
+  },
+  {
+    "geonameId": 295511,
+    "displayName": "בני דרור",
+    "searchNames": [
+      "Bne Dror",
+      "בְּנֵי דְּרוֹר",
+      "בני דרור"
+    ]
+  },
+  {
+    "geonameId": 295510,
+    "displayName": "בני ראם",
+    "searchNames": [
+      "Bne Re’em",
+      "Bne Re'em",
+      "בְּנֵי רְאֵם",
+      "בני ראם"
+    ]
+  },
+  {
+    "geonameId": 295509,
+    "displayName": "בני ציון",
+    "searchNames": [
+      "Bne Tsiyon",
+      "בני ציון"
+    ]
+  },
+  {
+    "geonameId": 295515,
+    "displayName": "בני עייש",
+    "searchNames": [
+      "Bnei Ayish",
+      "בני עיש",
+      "בני עייש"
+    ]
+  },
+  {
+    "geonameId": 295514,
+    "displayName": "בני ברק",
+    "searchNames": [
+      "Bnei Brak",
+      "בני ברק"
+    ]
+  },
+  {
+    "geonameId": 11979636,
+    "displayName": "בועיינה-נוג'ידאת",
+    "searchNames": [
+      "Bu'ayna-Nujaydat",
+      "בועיינה-נוג'ידאת"
+    ]
+  },
+  {
+    "geonameId": 295379,
+    "displayName": "פקיעין",
+    "searchNames": [
+      "Buqei‘a",
+      "Buqei'a",
+      "אל-בוקיעה",
+      "בקיעה",
+      "פְּקִיעִין",
+      "פקיעין"
+    ]
+  },
+  {
+    "geonameId": 295375,
+    "displayName": "בורגתה",
+    "searchNames": [
+      "Burgeta",
+      "בורגתה"
+    ]
+  },
+  {
+    "geonameId": 295372,
+    "displayName": "בוסתן הגליל",
+    "searchNames": [
+      "Bustan HaGalil",
+      "בֻּסְתַּן הַגָּלִיל",
+      "בוסתן הגליל",
+      "בסתן הגליל"
+    ]
+  },
+  {
+    "geonameId": 295380,
+    "displayName": "בועינה",
+    "searchNames": [
+      "Bu‘eina",
+      "Bu`eina",
+      "בועינה",
+      "בעינה"
+    ]
+  },
+  {
+    "geonameId": 295571,
+    "displayName": "באקה אל-גרביה",
+    "searchNames": [
+      "Bāqa el Gharbīya",
+      "Baqa el Gharbiya",
+      "באקה אל-גרביה",
+      "בקה אל ע’רביה"
+    ]
+  },
+  {
+    "geonameId": 295404,
+    "displayName": "ביר אל מכסור",
+    "searchNames": [
+      "Bīr el Maksūr",
+      "Bir el Maksur",
+      "ביר אל מכסור"
+    ]
+  },
+  {
+    "geonameId": 7117228,
+    "displayName": "קיסריה",
+    "searchNames": [
+      "Caesarea",
+      "קיסריה"
+    ]
+  },
+  {
+    "geonameId": 295370,
+    "displayName": "דבוריה",
+    "searchNames": [
+      "Dabbūrīya",
+      "Dabburiya",
+      "דבוריה"
+    ]
+  },
+  {
+    "geonameId": 295367,
+    "displayName": "דפנה",
+    "searchNames": [
+      "Dafna",
+      "דַּפְנָה",
+      "דפנה"
+    ]
+  },
+  {
+    "geonameId": 295365,
+    "displayName": "דליית אל כרמל",
+    "searchNames": [
+      "Daliyat al Karmel",
+      "דליית אל כרמל",
+      "דלית אל כרמל",
+      "עיר הכרמל"
+    ]
+  },
+  {
+    "geonameId": 295341,
+    "displayName": "דיר אל-אסד",
+    "searchNames": [
+      "Deir el Asad",
+      "דֵיר אֶל-אַסַד",
+      "דיר אל-אסד"
+    ]
+  },
+  {
+    "geonameId": 295339,
+    "displayName": "דיר חנא",
+    "searchNames": [
+      "Deir Ḥannā",
+      "Deir Hanna",
+      "דֵיר חַנָּא",
+      "דיר חנא"
+    ]
+  },
+  {
+    "geonameId": 8199393,
+    "displayName": "דולב",
+    "searchNames": [
+      "Dolev",
+      "דולב"
+    ]
+  },
+  {
+    "geonameId": 12156602,
+    "displayName": "דריג'את",
+    "searchNames": [
+      "Drijat",
+      "דריג'את"
+    ]
+  },
+  {
+    "geonameId": 295331,
+    "displayName": "דבירה",
+    "searchNames": [
+      "Dvira",
+      "דבירה"
+    ]
+  },
+  {
+    "geonameId": 295185,
+    "displayName": "עין שריד",
+    "searchNames": [
+      "Ein Sarid",
+      "עֵין שָׂרִיד",
+      "עין שריד"
+    ]
+  },
+  {
+    "geonameId": 295182,
+    "displayName": "עין ורד",
+    "searchNames": [
+      "Ein Vered",
+      "עֵין וֶרֶד",
+      "עין ורד"
+    ]
+  },
+  {
+    "geonameId": 295249,
+    "displayName": "אל מזרעה",
+    "searchNames": [
+      "El Mazra‘a",
+      "El Mazra'a",
+      "אל מזרעה",
+      "מזרעה"
+    ]
+  },
+  {
+    "geonameId": 295263,
+    "displayName": "אלישמע",
+    "searchNames": [
+      "Elishama‘",
+      "Elishama'",
+      "אלישמע"
+    ]
+  },
+  {
+    "geonameId": 295241,
+    "displayName": "אילון",
+    "searchNames": [
+      "Elon",
+      "אילון"
+    ]
+  },
+  {
+    "geonameId": 295232,
+    "displayName": "אליכין",
+    "searchNames": [
+      "Elyakhin",
+      "אליכין"
+    ]
+  },
+  {
+    "geonameId": 8428480,
+    "displayName": "אלעד",
+    "searchNames": [
+      "El‘ad",
+      "El'ad",
+      "אלעד"
+    ]
+  },
+  {
+    "geonameId": 283989,
+    "displayName": "אלעזר",
+    "searchNames": [
+      "El‘azar",
+      "El'azar",
+      "אלעזר"
+    ]
+  },
+  {
+    "geonameId": 295228,
+    "displayName": "אמונים",
+    "searchNames": [
+      "Emunim",
+      "אמונים"
+    ]
+  },
+  {
+    "geonameId": 295157,
+    "displayName": "א שיח’ דאוד",
+    "searchNames": [
+      "Esh Sheikh Dannūn",
+      "Esh Sheikh Dannun",
+      "א שיח’ דאוד",
+      "א שיח’ דנון",
+      "שייח' דנון"
+    ]
+  },
+  {
+    "geonameId": 295143,
+    "displayName": "אשתאול",
+    "searchNames": [
+      "Eshta’ol",
+      "Eshta'ol",
+      "אשתאול"
+    ]
+  },
+  {
+    "geonameId": 295123,
+    "displayName": "אבן שמואל",
+    "searchNames": [
+      "Even Shemu’el",
+      "Even Shemu'el",
+      "אבן שמואל"
+    ]
+  },
+  {
+    "geonameId": 295122,
+    "displayName": "אבן יהודה",
+    "searchNames": [
+      "Even Yehuda",
+      "אבן יהודה"
+    ]
+  },
+  {
+    "geonameId": 295130,
+    "displayName": "א טיבה",
+    "searchNames": [
+      "Eṭ Ṭaiyiba",
+      "Et Taiyiba",
+      "א טיבה"
+    ]
+  },
+  {
+    "geonameId": 295127,
+    "displayName": "א טירה",
+    "searchNames": [
+      "Eṭ Ṭīra",
+      "Et Tira",
+      "א טירה",
+      "טירה"
+    ]
+  },
+  {
+    "geonameId": 295104,
+    "displayName": "מפשטה",
+    "searchNames": [
+      "Fassūta",
+      "Fassuta",
+      "מפשטה",
+      "פַסּוּטָה",
+      "פסוטה"
+    ]
+  },
+  {
+    "geonameId": 295269,
+    "displayName": "פוריידיס",
+    "searchNames": [
+      "Furaydis",
+      "אל פרידיס",
+      "פֻרֵידִיס",
+      "פארדיס",
+      "פורידיס"
+    ]
+  },
+  {
+    "geonameId": 170378,
+    "displayName": "פיק",
+    "searchNames": [
+      "Fīq",
+      "Fiq"
+    ]
+  },
+  {
+    "geonameId": 8340977,
+    "displayName": "גן נר",
+    "searchNames": [
+      "Gan Ner",
+      "גַּן נֵר",
+      "גן נר"
+    ]
+  },
+  {
+    "geonameId": 295080,
+    "displayName": "גן יבנה",
+    "searchNames": [
+      "Gan Yavne",
+      "גן יבנה"
+    ]
+  },
+  {
+    "geonameId": 295089,
+    "displayName": "גני תיקווה",
+    "searchNames": [
+      "Ganei Tikva",
+      "גני תיקווה",
+      "גני תקוה",
+      "גני תקווה"
+    ]
+  },
+  {
+    "geonameId": 295064,
+    "displayName": "גדרה",
+    "searchNames": [
+      "Gedera",
+      "גדרה"
+    ]
+  },
+  {
+    "geonameId": 295042,
+    "displayName": "גשר הזיו",
+    "searchNames": [
+      "Gesher HaZiv",
+      "גֶּשֶׁר הַזִּיו",
+      "גשר הזיו"
+    ]
+  },
+  {
+    "geonameId": 295037,
+    "displayName": "גבע כרמל",
+    "searchNames": [
+      "Geva‘ Karmel",
+      "Geva' Karmel",
+      "גֶּבַע כַּרְמֶל",
+      "גבע כרמל"
+    ]
+  },
+  {
+    "geonameId": 173882,
+    "displayName": "אל ע’גיר",
+    "searchNames": [
+      "Ghajar",
+      "אל ע’גיר",
+      "ע'ג'ר",
+      "ר'ג'ר",
+      "רג'ר"
+    ]
+  },
+  {
+    "geonameId": 295011,
+    "displayName": "גילת",
+    "searchNames": [
+      "Gilat",
+      "גילת"
+    ]
+  },
+  {
+    "geonameId": 8310823,
+    "displayName": "גילון",
+    "searchNames": [
+      "Gilon",
+      "גִּילוֹן",
+      "גילון"
+    ]
+  },
+  {
+    "geonameId": 295007,
+    "displayName": "גמזו",
+    "searchNames": [
+      "Gimzo",
+      "גִּמְזוֹ",
+      "גמזו"
+    ]
+  },
+  {
+    "geonameId": 294981,
+    "displayName": "גיבעת שמואל",
+    "searchNames": [
+      "Giv'at Shmuel",
+      "גבעת שמואל",
+      "גיבעת שמואל"
+    ]
+  },
+  {
+    "geonameId": 8199390,
+    "displayName": "גבעון החדשה",
+    "searchNames": [
+      "Giv'on HaHadasha",
+      "גִּבְעוֹן הַחֲדָשָׁה",
+      "גבעון החדשה"
+    ]
+  },
+  {
+    "geonameId": 10860931,
+    "displayName": "גבעות בר",
+    "searchNames": [
+      "Giv'ot Bar",
+      "גבעות בר"
+    ]
+  },
+  {
+    "geonameId": 281187,
+    "displayName": "גבעת חנניה",
+    "searchNames": [
+      "Giv`at H̱ananya",
+      "Giv`at Hananya",
+      "אבו תור",
+      "גבעת חנניה"
+    ]
+  },
+  {
+    "geonameId": 294999,
+    "displayName": "גבעתיים",
+    "searchNames": [
+      "Givatayim",
+      "גבעתיים",
+      "גבעתים",
+      "גיבעתיים"
+    ]
+  },
+  {
+    "geonameId": 8140105,
+    "displayName": "גבעת אבני",
+    "searchNames": [
+      "Giv‘at Avni",
+      "Giv'at Avni",
+      "גִּבְעַת אַבְנִי",
+      "גבעת אבני"
+    ]
+  },
+  {
+    "geonameId": 294998,
+    "displayName": "גבעת ברנר",
+    "searchNames": [
+      "Giv‘at Brenner",
+      "Giv'at Brenner",
+      "גִּבְעַת בְּרֶנֶר",
+      "גבעת ברנר"
+    ]
+  },
+  {
+    "geonameId": 8264692,
+    "displayName": "גבעת אלה",
+    "searchNames": [
+      "Giv‘at Ela",
+      "Giv'at Ela",
+      "גִּבְעַת אֵלָה",
+      "גבעת אלה"
+    ]
+  },
+  {
+    "geonameId": 294995,
+    "displayName": "גבעת חיים איחוד",
+    "searchNames": [
+      "Giv‘at H̱ayyim Iẖud",
+      "Giv'at Hayyim Ihud",
+      "גבעת חיים",
+      "גבעת חיים (איחוד)",
+      "גבעת חיים אחוד",
+      "גבעת חיים איחוד"
+    ]
+  },
+  {
+    "geonameId": 10247989,
+    "displayName": "גבעת חיים מאחד",
+    "searchNames": [
+      "Giv‘at H̱ayyim Me’uẖad",
+      "Giv'at Hayyim Me'uhad",
+      "גבעת חיים (מאוחד)",
+      "גבעת חיים מאחד"
+    ]
+  },
+  {
+    "geonameId": 294980,
+    "displayName": "גבעת יערים",
+    "searchNames": [
+      "Giv‘at Ye‘arim",
+      "Giv'at Ye'arim",
+      "גִּבְעַת יְעָרִים",
+      "גבעת יערים",
+      "גבעת ירעים"
+    ]
+  },
+  {
+    "geonameId": 294992,
+    "displayName": "גבעתי",
+    "searchNames": [
+      "Giv‘ati",
+      "Giv'ati",
+      "גִּבְעָתִי",
+      "גבעתי"
+    ]
+  },
+  {
+    "geonameId": 294805,
+    "displayName": "הזורעים",
+    "searchNames": [
+      "HaZor‘im",
+      "HaZor'im",
+      "הַזּוֹרְעִים",
+      "הזורעים"
+    ]
+  },
+  {
+    "geonameId": 282582,
+    "displayName": "הר אדר",
+    "searchNames": [
+      "Har Adar",
+      "הר אדר"
+    ]
+  },
+  {
+    "geonameId": 8265537,
+    "displayName": "הרדוף",
+    "searchNames": [
+      "Harduf",
+      "הַרְדּוּף",
+      "הרדוף"
+    ]
+  },
+  {
+    "geonameId": 8199382,
+    "displayName": "חשמונאים",
+    "searchNames": [
+      "Hashmonaim",
+      "חשמונאים"
+    ]
+  },
+  {
+    "geonameId": 294778,
+    "displayName": "הרצלייה",
+    "searchNames": [
+      "Herzliya",
+      "הרצליה",
+      "הרצלייה"
+    ]
+  },
+  {
+    "geonameId": 8478264,
+    "displayName": "הרצליה פיתוח",
+    "searchNames": [
+      "Herzliya Pituah"
+    ]
+  },
+  {
+    "geonameId": 294760,
+    "displayName": "הוד השרון",
+    "searchNames": [
+      "Hod HaSharon",
+      "הוד השרון",
+      "חוד השרון"
+    ]
+  },
+  {
+    "geonameId": 386169,
+    "displayName": "הושעיה",
+    "searchNames": [
+      "Hosha‘ya",
+      "Hosha'ya",
+      "הושעיה"
+    ]
+  },
+  {
+    "geonameId": 294942,
+    "displayName": "חדיד",
+    "searchNames": [
+      "H̱adid",
+      "Hadid",
+      "חדיד"
+    ]
+  },
+  {
+    "geonameId": 294928,
+    "displayName": "חגור",
+    "searchNames": [
+      "H̱agor",
+      "Hagor",
+      "חגור"
+    ]
+  },
+  {
+    "geonameId": 8309927,
+    "displayName": "חמאם",
+    "searchNames": [
+      "H̱amam",
+      "Hamam",
+      "חַמָּם",
+      "חמאם",
+      "חמם"
+    ]
+  },
+  {
+    "geonameId": 8141842,
+    "displayName": "חריש",
+    "searchNames": [
+      "H̱arish",
+      "Harish",
+      "חָרִישׁ",
+      "חריש"
+    ]
+  },
+  {
+    "geonameId": 294809,
+    "displayName": "חצור הגלילית",
+    "searchNames": [
+      "H̱atsor HaGlilit",
+      "Hatsor HaGlilit",
+      "חצור הגלילית"
+    ]
+  },
+  {
+    "geonameId": 294785,
+    "displayName": "חמ''ד",
+    "searchNames": [
+      "H̱emed",
+      "Hemed",
+      "חמ''ד",
+      "חמד"
+    ]
+  },
+  {
+    "geonameId": 294781,
+    "displayName": "חירות",
+    "searchNames": [
+      "H̱erut",
+      "Herut",
+      "חֵרוּת",
+      "חירות",
+      "חרות"
+    ]
+  },
+  {
+    "geonameId": 443090,
+    "displayName": "חספין",
+    "searchNames": [
+      "H̱ispin",
+      "Hispin",
+      "חספין"
+    ]
+  },
+  {
+    "geonameId": 294751,
+    "displayName": "חולון",
+    "searchNames": [
+      "H̱olon",
+      "Holon",
+      "חולון"
+    ]
+  },
+  {
+    "geonameId": 294680,
+    "displayName": "חוסן",
+    "searchNames": [
+      "H̱osen",
+      "Hosen",
+      "חֹסֶן",
+      "חוסן",
+      "חסן"
+    ]
+  },
+  {
+    "geonameId": 294674,
+    "displayName": "חולדה",
+    "searchNames": [
+      "H̱ulda",
+      "Hulda",
+      "חֻלְדָּה",
+      "חולדה",
+      "חלדה"
+    ]
+  },
+  {
+    "geonameId": 8374209,
+    "displayName": "חורה",
+    "searchNames": [
+      "H̱ura",
+      "Hura",
+      "חורה"
+    ]
+  },
+  {
+    "geonameId": 294661,
+    "displayName": "אבטין",
+    "searchNames": [
+      "Ibṭīn",
+      "Ibtin",
+      "אבטין"
+    ]
+  },
+  {
+    "geonameId": 294658,
+    "displayName": "אכסל",
+    "searchNames": [
+      "Iksāl",
+      "Iksal",
+      "אכסל",
+      "כסלות תבור"
+    ]
+  },
+  {
+    "geonameId": 294663,
+    "displayName": "אעבלין",
+    "searchNames": [
+      "I‘billīn",
+      "I'billin",
+      "אבלים",
+      "אעבלין"
+    ]
+  },
+  {
+    "geonameId": 293253,
+    "displayName": "יפו",
+    "searchNames": [
+      "Jaffa",
+      "יפו"
+    ]
+  },
+  {
+    "geonameId": 294634,
+    "displayName": "ג׳לג׳וליה",
+    "searchNames": [
+      "Jaljūlya",
+      "Jaljulya",
+      "ga׳leg׳wleyah",
+      "גַ׳לְג׳וּלְיָה",
+      "גלגל",
+      "ג’לג’וליה"
+    ]
+  },
+  {
+    "geonameId": 294630,
+    "displayName": "תל גת",
+    "searchNames": [
+      "Jatt",
+      "גַ'ת",
+      "ג’ת",
+      "תל גת"
+    ]
+  },
+  {
+    "geonameId": 294626,
+    "displayName": "ג'סר א-זרקא",
+    "searchNames": [
+      "Jisr ez Zarqā",
+      "Jisr ez Zarqa",
+      "גִ'סְּר א-זַּרְקָא",
+      "ג’סר א זרקא"
+    ]
+  },
+  {
+    "geonameId": 294622,
+    "displayName": "ג'דידה-מכר",
+    "searchNames": [
+      "Judeida Makr",
+      "גֻ'דֵידָה-מַכְּר",
+      "ג’דידה מכר"
+    ]
+  },
+  {
+    "geonameId": 294627,
+    "displayName": "ג’יש",
+    "searchNames": [
+      "Jīsh",
+      "Jish",
+      "גּוּשׁ חָלָב",
+      "גוש חלב",
+      "ג’יש"
+    ]
+  },
+  {
+    "geonameId": 294620,
+    "displayName": "ג'ולס",
+    "searchNames": [
+      "Jūlis",
+      "Julis",
+      "ג'וּלִס",
+      "ג’ולס"
+    ]
+  },
+  {
+    "geonameId": 294616,
+    "displayName": "כברי",
+    "searchNames": [
+      "Kabri",
+      "כַּבְּרִי",
+      "כברי"
+    ]
+  },
+  {
+    "geonameId": 11524864,
+    "displayName": "קדימה צורן",
+    "searchNames": [
+      "Kadima Zoran",
+      "קדימה צורן"
+    ]
+  },
+  {
+    "geonameId": 294613,
+    "displayName": "כפר ברא",
+    "searchNames": [
+      "Kafr Barā",
+      "Kafr Bara",
+      "כַּפְר בַּרָא",
+      "כפר ברא"
+    ]
+  },
+  {
+    "geonameId": 294611,
+    "displayName": "כפר כמא",
+    "searchNames": [
+      "Kafr Kammā",
+      "Kafr Kamma",
+      "כפר כמא"
+    ]
+  },
+  {
+    "geonameId": 294610,
+    "displayName": "כפר כנא",
+    "searchNames": [
+      "Kafr Kannā",
+      "Kafr Kanna",
+      "כפר כנא"
+    ]
+  },
+  {
+    "geonameId": 294608,
+    "displayName": "כפר מנדא",
+    "searchNames": [
+      "Kafr Mandā",
+      "Kafr Manda",
+      "כפר מנדא"
+    ]
+  },
+  {
+    "geonameId": 294607,
+    "displayName": "כפר מצר",
+    "searchNames": [
+      "Kafr Miṣr",
+      "Kafr Misr",
+      "כפר מצר"
+    ]
+  },
+  {
+    "geonameId": 294605,
+    "displayName": "כפר קרע",
+    "searchNames": [
+      "Kafr Qari‘",
+      "Kafr Qari'",
+      "כַּפְר קַרִע",
+      "כפר קרע"
+    ]
+  },
+  {
+    "geonameId": 294604,
+    "displayName": "כפר קאסם",
+    "searchNames": [
+      "Kafr Qāsim",
+      "Kafr Qasim",
+      "כַּפְר קָאסִם",
+      "כפר קסם"
+    ]
+  },
+  {
+    "geonameId": 9618076,
+    "displayName": "כמאנה",
+    "searchNames": [
+      "Kammana",
+      "כמאנה"
+    ]
+  },
+  {
+    "geonameId": 294577,
+    "displayName": "כרמיאל",
+    "searchNames": [
+      "Karmi’el",
+      "Karmi'el",
+      "כרמיאל"
+    ]
+  },
+  {
+    "geonameId": 8183071,
+    "displayName": "כרמי יוסף",
+    "searchNames": [
+      "Karmé Yosef",
+      "Karme Yosef",
+      "כַּרְמֵי יוֹסֵף",
+      "כרמי יוסף"
+    ]
+  },
+  {
+    "geonameId": 443093,
+    "displayName": "קצרין",
+    "searchNames": [
+      "Katzrin",
+      "קַצְרִין",
+      "קצרין"
+    ]
+  },
+  {
+    "geonameId": 294571,
+    "displayName": "כוכב אבו אל-היג'א",
+    "searchNames": [
+      "Kaukab Abū el Hījā",
+      "Kaukab Abu el Hija",
+      "כַּוּכַּבּ אַבּוּ אל-הִיגַ'א",
+      "כוכב אנו אל היג’א"
+    ]
+  },
+  {
+    "geonameId": 8265524,
+    "displayName": "כעבייה-טבאש-הג'אג'רה",
+    "searchNames": [
+      "Ka‘abiyya-Tabbash-H̱ajajra",
+      "Ka`abiyya-Tabbash-Hajajra",
+      "כעבייה",
+      "כעבייה-טבאש-הג'אג'רה"
+    ]
+  },
+  {
+    "geonameId": 294498,
+    "displayName": "כפר ויתקין",
+    "searchNames": [
+      "Kefar Vitqin",
+      "כְּפַר וִיתְקִין",
+      "כפר ויתקין"
+    ]
+  },
+  {
+    "geonameId": 294558,
+    "displayName": "כפר בילו",
+    "searchNames": [
+      "Kfar Bilu",
+      "KfarBilu",
+      "כְּפַר בִּילוּ",
+      "כפר בילו"
+    ]
+  },
+  {
+    "geonameId": 294537,
+    "displayName": "כפר הראה",
+    "searchNames": [
+      "Kfar HaRo’e",
+      "KfarHaRo'e",
+      "כְּפַר הָרֹאֶה",
+      "כפר הרא’’ה"
+    ]
+  },
+  {
+    "geonameId": 294533,
+    "displayName": "כפר הס",
+    "searchNames": [
+      "Kfar Hess",
+      "כְּפַר הֶס",
+      "כפר הס"
+    ]
+  },
+  {
+    "geonameId": 294545,
+    "displayName": "כפר חבד",
+    "searchNames": [
+      "Kfar H̱abad",
+      "KfarHabad",
+      "כְּפַר חַבָּד",
+      "כפר חב’’ד"
+    ]
+  },
+  {
+    "geonameId": 294532,
+    "displayName": "כפר חטים",
+    "searchNames": [
+      "Kfar H̱ittim",
+      "KfarHittim",
+      "כפר חטים"
+    ]
+  },
+  {
+    "geonameId": 294526,
+    "displayName": "כפר מנחם",
+    "searchNames": [
+      "Kfar Menaẖem",
+      "KfarMenahem",
+      "כְּפַר מְנַחֵם",
+      "כפר מנחם"
+    ]
+  },
+  {
+    "geonameId": 8199384,
+    "displayName": "כפר האורנים",
+    "searchNames": [
+      "Kfar NaOranim",
+      "כְּפָר הָאֳרָנִים",
+      "כפר האורנים"
+    ]
+  },
+  {
+    "geonameId": 294521,
+    "displayName": "כפר נטר",
+    "searchNames": [
+      "Kfar Netter",
+      "KfarNetter",
+      "כְּפַר נֶטֶר",
+      "כפר נטר"
+    ]
+  },
+  {
+    "geonameId": 294520,
+    "displayName": "כפר פינס",
+    "searchNames": [
+      "Kfar Pines",
+      "KfarPines",
+      "כפר פינס"
+    ]
+  },
+  {
+    "geonameId": 294517,
+    "displayName": "כפר ראש הנקרה",
+    "searchNames": [
+      "Kfar Rosh HaNiqra",
+      "KfarRoshHaNiqra",
+      "כפר ראש הנקרה"
+    ]
+  },
+  {
+    "geonameId": 294514,
+    "displayName": "כפר סבא",
+    "searchNames": [
+      "Kfar Saba",
+      "כפר סבא"
+    ]
+  },
+  {
+    "geonameId": 294508,
+    "displayName": "כפר שמריהו",
+    "searchNames": [
+      "Kfar Shmaryahu",
+      "KfarShmaryahu",
+      "כפר שמריהו"
+    ]
+  },
+  {
+    "geonameId": 294505,
+    "displayName": "כפר סירקין",
+    "searchNames": [
+      "Kfar Sirkin",
+      "כְּפַר סִירְקִין",
+      "כפר סירקין"
+    ]
+  },
+  {
+    "geonameId": 294502,
+    "displayName": "כפר תבור",
+    "searchNames": [
+      "Kfar Tavor",
+      "כפר תבור"
+    ]
+  },
+  {
+    "geonameId": 386445,
+    "displayName": "כפר ורדים",
+    "searchNames": [
+      "Kfar Vradim",
+      "כפר ורדים"
+    ]
+  },
+  {
+    "geonameId": 294497,
+    "displayName": "כפר ורבורג",
+    "searchNames": [
+      "Kfar Warburg",
+      "כְּפַר וַרְבּוּרְג",
+      "כפר ורבורג"
+    ]
+  },
+  {
+    "geonameId": 294600,
+    "displayName": "כפר יסיף",
+    "searchNames": [
+      "Kfar Yasif",
+      "כַּפְר יָסִיף",
+      "כפר יסיף"
+    ]
+  },
+  {
+    "geonameId": 294492,
+    "displayName": "כפר יונה",
+    "searchNames": [
+      "Kfar Yona",
+      "כפר יונה"
+    ]
+  },
+  {
+    "geonameId": 8374146,
+    "displayName": "חרבת אבו תלול",
+    "searchNames": [
+      "Khirbat Abu Tulūl",
+      "Khirbat Abu Tulul",
+      "חרבת אבו תלול"
+    ]
+  },
+  {
+    "geonameId": 293842,
+    "displayName": "קריית גת",
+    "searchNames": [
+      "Kiryat Gat",
+      "קריית גת",
+      "קרית גת"
+    ]
+  },
+  {
+    "geonameId": 12031840,
+    "displayName": "קריית אונו",
+    "searchNames": [
+      "Kiryat Ono",
+      "קִרְיַת אוֹנוֹ",
+      "קריית אונו",
+      "קרית אונו"
+    ]
+  },
+  {
+    "geonameId": 11979665,
+    "displayName": "כסרא סומיע",
+    "searchNames": [
+      "Kisra - Sume'a",
+      "כִּסְרָא-סֻמֵיע",
+      "כסרא סומיע"
+    ]
+  },
+  {
+    "geonameId": 283047,
+    "displayName": "כוכב השחר",
+    "searchNames": [
+      "Kokhav HaShaẖar",
+      "Kokhav HaShahar",
+      "כּוֹכַב הַשַּׁחַר",
+      "כוכב השחר"
+    ]
+  },
+  {
+    "geonameId": 294449,
+    "displayName": "כוכב מיכאל שבל",
+    "searchNames": [
+      "Kokhav Michael Sobell",
+      "כּוֹכַב מִיכָאֵל",
+      "כוכב מיכאל",
+      "כוכב מיכאל שבל"
+    ]
+  },
+  {
+    "geonameId": 8141161,
+    "displayName": "כוכב יאיר",
+    "searchNames": [
+      "Kokhav Ya’ir",
+      "Kokhav Ya'ir",
+      "כּוֹכַב יָאִיר-צוּר יִגְאָל",
+      "כוכב יאיר",
+      "כוכב יאיר-צור יגאל"
+    ]
+  },
+  {
+    "geonameId": 8374220,
+    "displayName": "כסיפה",
+    "searchNames": [
+      "Kuseifa",
+      "כְּסֵיפָה",
+      "כסיפה"
+    ]
+  },
+  {
+    "geonameId": 294615,
+    "displayName": "כאבול",
+    "searchNames": [
+      "Kābūl",
+      "Kabul",
+      "כאבול",
+      "כבול"
+    ]
+  },
+  {
+    "geonameId": 294435,
+    "displayName": "להבות חביבה",
+    "searchNames": [
+      "Lahavot H̱aviva",
+      "Lahavot Haviva",
+      "לְהֲבוֹת חֲבִיבָה",
+      "להבות חביבה"
+    ]
+  },
+  {
+    "geonameId": 8199383,
+    "displayName": "לפיד",
+    "searchNames": [
+      "Lapid",
+      "לפיד"
+    ]
+  },
+  {
+    "geonameId": 8184241,
+    "displayName": "לקיה",
+    "searchNames": [
+      "Laqiyya",
+      "לָקִיָּה",
+      "לקיה"
+    ]
+  },
+  {
+    "geonameId": 6693244,
+    "displayName": "להבים",
+    "searchNames": [
+      "Lehavim",
+      "להבים"
+    ]
+  },
+  {
+    "geonameId": 294421,
+    "displayName": "לוד",
+    "searchNames": [
+      "Lod",
+      "לד",
+      "לוד"
+    ]
+  },
+  {
+    "geonameId": 11979755,
+    "displayName": "מעלה עירון",
+    "searchNames": [
+      "Maale Iron",
+      "מעלה עירון"
+    ]
+  },
+  {
+    "geonameId": 294395,
+    "displayName": "מבועים",
+    "searchNames": [
+      "Mabbu‘im",
+      "Mabbu'im",
+      "מַבּוּעִים",
+      "מבועים"
+    ]
+  },
+  {
+    "geonameId": 294388,
+    "displayName": "מגל",
+    "searchNames": [
+      "Maggal",
+      "מגל"
+    ]
+  },
+  {
+    "geonameId": 294387,
+    "displayName": "מע'אר",
+    "searchNames": [
+      "Maghār",
+      "Maghar",
+      "מַעָ'אר",
+      "מג'אר",
+      "מע’ר",
+      "מראר"
+    ]
+  },
+  {
+    "geonameId": 294373,
+    "displayName": "מג'ד אל-כרום",
+    "searchNames": [
+      "Majd el Kurūm",
+      "Majd el Kurum",
+      "בית כרם",
+      "מַגְ'ד אל-כֻּרוּם",
+      "מג’ד אל-כרום"
+    ]
+  },
+  {
+    "geonameId": 9978429,
+    "displayName": "מנשית זבדה",
+    "searchNames": [
+      "Manshīyet Zabda",
+      "Manshiyet Zabda",
+      "מנשייה זבדה‎",
+      "מנשית זבדה"
+    ]
+  },
+  {
+    "geonameId": 8428532,
+    "displayName": "מתן",
+    "searchNames": [
+      "Matan",
+      "מתן"
+    ]
+  },
+  {
+    "geonameId": 294302,
+    "displayName": "מצליח",
+    "searchNames": [
+      "Matsliaẖ",
+      "Matsliah",
+      "מַצְלִיחַ",
+      "מצליח"
+    ]
+  },
+  {
+    "geonameId": 294295,
+    "displayName": "מצובה",
+    "searchNames": [
+      "Matsuva",
+      "מַצּוּבָה",
+      "מצובה"
+    ]
+  },
+  {
+    "geonameId": 294303,
+    "displayName": "מזכרת בתיה",
+    "searchNames": [
+      "Mazkeret Batya",
+      "מזכרת בתיה"
+    ]
+  },
+  {
+    "geonameId": 390289,
+    "displayName": "מזור",
+    "searchNames": [
+      "Mazor",
+      "מָזוֹר",
+      "מזור"
+    ]
+  },
+  {
+    "geonameId": 294410,
+    "displayName": "מעגן מיכאל",
+    "searchNames": [
+      "Ma‘agan Mikha’el",
+      "Ma'agan Mikha'el",
+      "מַעֲגַן מִיכָאֵל",
+      "מעגן מיכאל"
+    ]
+  },
+  {
+    "geonameId": 294392,
+    "displayName": "מעגלים",
+    "searchNames": [
+      "Ma‘galim",
+      "Ma'galim",
+      "מַעְגָלִים",
+      "מעגלים"
+    ]
+  },
+  {
+    "geonameId": 294347,
+    "displayName": "מאור",
+    "searchNames": [
+      "Ma’or",
+      "Ma'or",
+      "מָאוֹר",
+      "מאור"
+    ]
+  },
+  {
+    "geonameId": 294288,
+    "displayName": "מפלסים",
+    "searchNames": [
+      "Mefallesim",
+      "מְפַלְּסִים",
+      "מפלסים"
+    ]
+  },
+  {
+    "geonameId": 294286,
+    "displayName": "מגדים",
+    "searchNames": [
+      "Megadim",
+      "מְגָדִים",
+      "מגדים"
+    ]
+  },
+  {
+    "geonameId": 294470,
+    "displayName": "חרבת מיסר",
+    "searchNames": [
+      "Meisir",
+      "חרבת מיסר",
+      "מֵיסִר",
+      "מיסר"
+    ]
+  },
+  {
+    "geonameId": 8062538,
+    "displayName": "מיתר",
+    "searchNames": [
+      "Meitar",
+      "מֵיתָר",
+      "מיתר"
+    ]
+  },
+  {
+    "geonameId": 294273,
+    "displayName": "מנחמיה",
+    "searchNames": [
+      "Menaẖemya",
+      "Menahemya",
+      "מְנַחֶמְיָה",
+      "מנחמיה"
+    ]
+  },
+  {
+    "geonameId": 8072868,
+    "displayName": "מרכז שפירא",
+    "searchNames": [
+      "Merkaz Shapira",
+      "מֶרְכַּז שַׁפִּירָא",
+      "מרכז שפירא"
+    ]
+  },
+  {
+    "geonameId": 294247,
+    "displayName": "מטלה",
+    "searchNames": [
+      "Metula",
+      "מטלה"
+    ]
+  },
+  {
+    "geonameId": 294245,
+    "displayName": "מבשרת ציון",
+    "searchNames": [
+      "Mevasseret Tsiyyon",
+      "מבשרת ציון"
+    ]
+  },
+  {
+    "geonameId": 294244,
+    "displayName": "מבוא ביתר",
+    "searchNames": [
+      "Mevo Betar",
+      "מְבוֹא בֵּיתָר",
+      "מבוא ביתר",
+      "מבוא ניתר"
+    ]
+  },
+  {
+    "geonameId": 6929924,
+    "displayName": "מדרשת בן גוריון",
+    "searchNames": [
+      "Midreshet Ben-Gurion",
+      "מדרשת בן גוריון"
+    ]
+  },
+  {
+    "geonameId": 294214,
+    "displayName": "מגדל",
+    "searchNames": [
+      "Migdal",
+      "מִגְדָּל",
+      "מגדל"
+    ]
+  },
+  {
+    "geonameId": 294210,
+    "displayName": "מגדל העמק",
+    "searchNames": [
+      "Migdal Ha‘Emeq",
+      "Migdal Ha'Emeq",
+      "מגדל העמק"
+    ]
+  },
+  {
+    "geonameId": 294204,
+    "displayName": "מכמורת",
+    "searchNames": [
+      "Mikhmoret",
+      "מִכְמֹרֶת",
+      "מכמורת",
+      "מכמרת"
+    ]
+  },
+  {
+    "geonameId": 294184,
+    "displayName": "משמר הנגב",
+    "searchNames": [
+      "Mishmar HaNegev",
+      "מִשְׁמַר הַנֶּגֶב‎",
+      "משמר הנגב"
+    ]
+  },
+  {
+    "geonameId": 294185,
+    "displayName": "משמר העמק",
+    "searchNames": [
+      "Mishmar Ha‘Emeq",
+      "Mishmar Ha'Emeq",
+      "מִשְׁמַר הָעֵמֶק",
+      "משמר העמק"
+    ]
+  },
+  {
+    "geonameId": 294178,
+    "displayName": "משמרות",
+    "searchNames": [
+      "Mishmarot",
+      "מִשְׁמָרוֹת",
+      "משמרות"
+    ]
+  },
+  {
+    "geonameId": 294177,
+    "displayName": "משמרת",
+    "searchNames": [
+      "Mishmeret",
+      "מִשְׁמֶרֶת",
+      "משמרת",
+      "מתן"
+    ]
+  },
+  {
+    "geonameId": 8262022,
+    "displayName": "מצפה אביב",
+    "searchNames": [
+      "Mitspe Aviv",
+      "מִצְפֵּה אָבִיב",
+      "מצפה אביב",
+      "מצפה אבי’’ב",
+      "מצפה אברהם יעקב ברור"
+    ]
+  },
+  {
+    "geonameId": 8140106,
+    "displayName": "מצפה נטופה",
+    "searchNames": [
+      "Mitspe Netofa",
+      "MitspeNetofa",
+      "מִצְפֵּה נְטוֹפָה",
+      "מצפה נטופה"
+    ]
+  },
+  {
+    "geonameId": 294166,
+    "displayName": "מצפה רמון",
+    "searchNames": [
+      "Mitzpe Ramon",
+      "מצפה רמון"
+    ]
+  },
+  {
+    "geonameId": 282727,
+    "displayName": "מצפה יריחו",
+    "searchNames": [
+      "Miẕpé Yeriẖo",
+      "Mizpe Yeriho",
+      "מִצְפֵּה יְרִיחוֹ",
+      "מצפה יריחו"
+    ]
+  },
+  {
+    "geonameId": 294205,
+    "displayName": "מעיליא",
+    "searchNames": [
+      "Mi‘ilyā",
+      "Mi'ilya",
+      "מיעיליא",
+      "מעיליא",
+      "מעליא"
+    ]
+  },
+  {
+    "geonameId": 8199378,
+    "displayName": "מודיעין עילית",
+    "searchNames": [
+      "Modiin Ilit",
+      "מודיעין עילית"
+    ]
+  },
+  {
+    "geonameId": 282926,
+    "displayName": "מודיעין-מכבים-רעות",
+    "searchNames": [
+      "Modi‘in Makkabbim Re‘ut",
+      "Modi'in Makkabbim Re'ut",
+      "מוֹדִיעִין-מַכַּבִּים-רֵעוּת",
+      "מודיעין",
+      "מודיעין מכבים רעות",
+      "מכבים רעות",
+      "רעות"
+    ]
+  },
+  {
+    "geonameId": 295513,
+    "displayName": "מולדת",
+    "searchNames": [
+      "Moledet",
+      "מולדת"
+    ]
+  },
+  {
+    "geonameId": 8262019,
+    "displayName": "מורשת",
+    "searchNames": [
+      "Moreshet",
+      "מוֹרֶשֶׁת",
+      "מורשת"
+    ]
+  },
+  {
+    "geonameId": 294147,
+    "displayName": "מוצא עלית",
+    "searchNames": [
+      "Motsa ‘Illit",
+      "Motsa 'Illit",
+      "מוצא עלית"
+    ]
+  },
+  {
+    "geonameId": 294142,
+    "displayName": "מקיבלה",
+    "searchNames": [
+      "Muqeibila",
+      "מֻקֵיבִּלָה",
+      "מקיבלה"
+    ]
+  },
+  {
+    "geonameId": 294140,
+    "displayName": "מוסמוס",
+    "searchNames": [
+      "Muṣmuṣ",
+      "Musmus",
+      "מוסמוס",
+      "מצמץ"
+    ]
+  },
+  {
+    "geonameId": 8199389,
+    "displayName": "נעלה",
+    "searchNames": [
+      "Na'ale",
+      "נַעֲלֶה",
+      "נעלה"
+    ]
+  },
+  {
+    "geonameId": 294117,
+    "displayName": "נהריה",
+    "searchNames": [
+      "Nahariyya",
+      "נהריה",
+      "‏נהריה"
+    ]
+  },
+  {
+    "geonameId": 294089,
+    "displayName": "ניין",
+    "searchNames": [
+      "Nayn",
+      "ניין",
+      "נין",
+      "נעים"
+    ]
+  },
+  {
+    "geonameId": 294114,
+    "displayName": "נחף",
+    "searchNames": [
+      "Naḥf",
+      "Nahf",
+      "נחף"
+    ]
+  },
+  {
+    "geonameId": 294097,
+    "displayName": "נוף הגליל",
+    "searchNames": [
+      "Naẕerat ‘Illit",
+      "Nazerat 'Illit",
+      "נוֹף הַגָּלִיל",
+      "נוף הגליל",
+      "נצרת עלית"
+    ]
+  },
+  {
+    "geonameId": 282597,
+    "displayName": "תקוע",
+    "searchNames": [
+      "Naẖal Teqoa‘",
+      "Nahal Teqoa'",
+      "תְּקוֹעַ",
+      "תקוע"
+    ]
+  },
+  {
+    "geonameId": 294135,
+    "displayName": "נען",
+    "searchNames": [
+      "Na‘an",
+      "Na'an",
+      "נַעַן",
+      "נען"
+    ]
+  },
+  {
+    "geonameId": 294092,
+    "displayName": "נהורה",
+    "searchNames": [
+      "Nehora",
+      "נְהוֹרָה",
+      "נהורה"
+    ]
+  },
+  {
+    "geonameId": 294079,
+    "displayName": "נס הרים",
+    "searchNames": [
+      "Nes Harim",
+      "נֵס הָרִים",
+      "נס הרים"
+    ]
+  },
+  {
+    "geonameId": 294078,
+    "displayName": "נשר",
+    "searchNames": [
+      "Nesher",
+      "נשר"
+    ]
+  },
+  {
+    "geonameId": 294074,
+    "displayName": "נס ציונה",
+    "searchNames": [
+      "Ness Ziona",
+      "נס ציונה"
+    ]
+  },
+  {
+    "geonameId": 294068,
+    "displayName": "נתיבות",
+    "searchNames": [
+      "Netivot",
+      "נתיבות"
+    ]
+  },
+  {
+    "geonameId": 294044,
+    "displayName": "נווה ימין",
+    "searchNames": [
+      "Neve Yamin",
+      "נוה ימין",
+      "נווה ימין"
+    ]
+  },
+  {
+    "geonameId": 294043,
+    "displayName": "נווה ירק",
+    "searchNames": [
+      "Neve Yaraq",
+      "נְוֵה יָרָק",
+      "נוה ירק",
+      "נווה ירק"
+    ]
+  },
+  {
+    "geonameId": 294093,
+    "displayName": "נחלים",
+    "searchNames": [
+      "Neẖalim",
+      "Nehalim",
+      "נחלים"
+    ]
+  },
+  {
+    "geonameId": 294091,
+    "displayName": "נחושה",
+    "searchNames": [
+      "Neẖusha",
+      "Nehusha",
+      "נְחוּשָׁה",
+      "נחושה"
+    ]
+  },
+  {
+    "geonameId": 8199388,
+    "displayName": "נילי",
+    "searchNames": [
+      "Nili",
+      "נִילִי",
+      "נילי"
+    ]
+  },
+  {
+    "geonameId": 294029,
+    "displayName": "ניר גלים",
+    "searchNames": [
+      "Nir Gallim",
+      "נִיר גַּלִּים",
+      "ניר גלים"
+    ]
+  },
+  {
+    "geonameId": 294021,
+    "displayName": "ניר צבי",
+    "searchNames": [
+      "Nir Tsvi",
+      "ניר צבי"
+    ]
+  },
+  {
+    "geonameId": 294012,
+    "displayName": "ניצני עוז",
+    "searchNames": [
+      "Nitsane ‘Oz",
+      "Nitsane 'Oz",
+      "נִצָּנֵי עֹז",
+      "ניצני עוז",
+      "נצני עוז"
+    ]
+  },
+  {
+    "geonameId": 294539,
+    "displayName": "ניצן",
+    "searchNames": [
+      "Niẕẕan",
+      "Nizzan",
+      "דחן",
+      "כפר הנוער ניצנים",
+      "ניצן",
+      "נצן"
+    ]
+  },
+  {
+    "geonameId": 8199379,
+    "displayName": "נוף איילון",
+    "searchNames": [
+      "Nof Ayalon",
+      "נוף איילון"
+    ]
+  },
+  {
+    "geonameId": 8265522,
+    "displayName": "נופית",
+    "searchNames": [
+      "Nofit",
+      "נוֹפִית",
+      "נופית",
+      "פי נר"
+    ]
+  },
+  {
+    "geonameId": 294003,
+    "displayName": "נורדייה",
+    "searchNames": [
+      "Nordiya",
+      "נוֹרְדִיָּה",
+      "נורדיה",
+      "נורדייה"
+    ]
+  },
+  {
+    "geonameId": 294099,
+    "displayName": "נעורה",
+    "searchNames": [
+      "Nā‘ūra",
+      "Na'ura",
+      "נָעוּרָה",
+      "נעורה"
+    ]
+  },
+  {
+    "geonameId": 293992,
+    "displayName": "אופקים",
+    "searchNames": [
+      "Ofaqim",
+      "אופקים",
+      "אפקים"
+    ]
+  },
+  {
+    "geonameId": 293969,
+    "displayName": "אור עקיבא",
+    "searchNames": [
+      "Or Akiva",
+      "אור עקיבא"
+    ]
+  },
+  {
+    "geonameId": 293962,
+    "displayName": "אור יהודה",
+    "searchNames": [
+      "Or Yehuda",
+      "אור יהודה"
+    ]
+  },
+  {
+    "geonameId": 293976,
+    "displayName": "אורה",
+    "searchNames": [
+      "Ora",
+      "אורה"
+    ]
+  },
+  {
+    "geonameId": 293942,
+    "displayName": "פרדסייה",
+    "searchNames": [
+      "Pardesiya",
+      "פרדסיה",
+      "פרדסייה"
+    ]
+  },
+  {
+    "geonameId": 293943,
+    "displayName": "פרדס חנה-כרכור",
+    "searchNames": [
+      "Pardés H̱anna Karkur",
+      "Pardes Hanna Karkur",
+      "פַּרְדֵּס חַנָּה-כַּרְכּוּר",
+      "פרדס חנה כרכור"
+    ]
+  },
+  {
+    "geonameId": 293918,
+    "displayName": "פתח תקווה",
+    "searchNames": [
+      "Petaẖ Tiqva",
+      "Petah Tiqva",
+      "פתח תיקוה",
+      "פתח תיקווה",
+      "פתח תקוה",
+      "פתח תקווה"
+    ]
+  },
+  {
+    "geonameId": 293905,
+    "displayName": "פוריה עלית",
+    "searchNames": [
+      "Poria Illit",
+      "פּוֹרִיָּה עִלִּית",
+      "פוריה עלית"
+    ]
+  },
+  {
+    "geonameId": 293906,
+    "displayName": "נוה עובד",
+    "searchNames": [
+      "Poriyya",
+      "נוה עובד",
+      "פּוֹרִיָּה - נְוֵה עוֹבֵד",
+      "פוריה",
+      "פורייה"
+    ]
+  },
+  {
+    "geonameId": 293896,
+    "displayName": "קלנסווה",
+    "searchNames": [
+      "Qalansuwa",
+      "קלנסוה",
+      "קלנסווה"
+    ]
+  },
+  {
+    "geonameId": 293852,
+    "displayName": "קדרון",
+    "searchNames": [
+      "Qidron",
+      "קִדְרוֹן",
+      "קדרון"
+    ]
+  },
+  {
+    "geonameId": 293845,
+    "displayName": "קריית אתא",
+    "searchNames": [
+      "Qiryat Ata",
+      "קריית אתא",
+      "קרית אתא"
+    ]
+  },
+  {
+    "geonameId": 293844,
+    "displayName": "קריית ביאליק",
+    "searchNames": [
+      "Qiryat Bialik",
+      "קריית ביאליק",
+      "קרית ביאליק"
+    ]
+  },
+  {
+    "geonameId": 293837,
+    "displayName": "קריית היובל",
+    "searchNames": [
+      "Qiryat HaYovel"
+    ]
+  },
+  {
+    "geonameId": 293835,
+    "displayName": "קריית מלאכי",
+    "searchNames": [
+      "Qiryat Mal’akhi",
+      "Qiryat Mal'akhi",
+      "קִרְיַת מַלְאָכִי",
+      "קריית מלאכי",
+      "קרית מלאכי"
+    ]
+  },
+  {
+    "geonameId": 293831,
+    "displayName": "קריית מוצקין",
+    "searchNames": [
+      "Qiryat Motsqin",
+      "קריית מוצקין",
+      "קרית מוצקון"
+    ]
+  },
+  {
+    "geonameId": 293825,
+    "displayName": "קריית שמונה",
+    "searchNames": [
+      "Qiryat Shmona",
+      "קריית שמונה",
+      "קרית שמונה"
+    ]
+  },
+  {
+    "geonameId": 293823,
+    "displayName": "קריית טבעון",
+    "searchNames": [
+      "Qiryat Tiv‘on",
+      "Qiryat Tiv'on",
+      "קִרְיַת טִבְעוֹן",
+      "קריית טבעון",
+      "קרית טבעון"
+    ]
+  },
+  {
+    "geonameId": 293822,
+    "displayName": "קריית ים",
+    "searchNames": [
+      "Qiryat Yam",
+      "קריית ים",
+      "קרית ים",
+      "קרית ימ"
+    ]
+  },
+  {
+    "geonameId": 293821,
+    "displayName": "קריית יערים",
+    "searchNames": [
+      "Qiryat Ye‘arim",
+      "Qiryat Ye'arim",
+      "כפר הנוער קרית יערים",
+      "קִרְיַת יְעָרִים",
+      "קרית יערים",
+      "קרית יערים-מוסד"
+    ]
+  },
+  {
+    "geonameId": 294552,
+    "displayName": "קרית עקרון",
+    "searchNames": [
+      "Qiryat ‘Eqron",
+      "Qiryat 'Eqron",
+      "קִרְיַת עֶקְרוֹן",
+      "קרית עקרון"
+    ]
+  },
+  {
+    "geonameId": 293807,
+    "displayName": "רעננה",
+    "searchNames": [
+      "Ra'anana",
+      "רעננה"
+    ]
+  },
+  {
+    "geonameId": 8184212,
+    "displayName": "רהט",
+    "searchNames": [
+      "Rahat",
+      "רהט",
+      "רהת"
+    ]
+  },
+  {
+    "geonameId": 293793,
+    "displayName": "ראמה",
+    "searchNames": [
+      "Rama",
+      "רָמָה",
+      "ראמה",
+      "רמה"
+    ]
+  },
+  {
+    "geonameId": 293785,
+    "displayName": "רמת הכובש",
+    "searchNames": [
+      "Ramat HaKovesh",
+      "רָמַת הַכּוֹבֵשׁ",
+      "רָמוֹת הַשָּׁבִים",
+      "רמת הכובש"
+    ]
+  },
+  {
+    "geonameId": 293783,
+    "displayName": "רמת השרון",
+    "searchNames": [
+      "Ramat HaSharon",
+      "רמת השרון"
+    ]
+  },
+  {
+    "geonameId": 293781,
+    "displayName": "רמת השופט",
+    "searchNames": [
+      "Ramat HaShofet",
+      "רָמַת הַשּׁוֹפֵט",
+      "רמת השופט"
+    ]
+  },
+  {
+    "geonameId": 293773,
+    "displayName": "רמת ישי",
+    "searchNames": [
+      "Ramat Yishay",
+      "רמת ישי"
+    ]
+  },
+  {
+    "geonameId": 293774,
+    "displayName": "רמת יוחנן",
+    "searchNames": [
+      "Ramat Yoẖanan",
+      "Ramat Yohanan",
+      "רָמַת יוֹחָנָן",
+      "רמת יוחנן"
+    ]
+  },
+  {
+    "geonameId": 293768,
+    "displayName": "רמלה",
+    "searchNames": [
+      "Ramla",
+      "רמלה"
+    ]
+  },
+  {
+    "geonameId": 293755,
+    "displayName": "רמות מנשה",
+    "searchNames": [
+      "Ramot Menashe",
+      "רָמוֹת מְנַשֶּׁה",
+      "רמות מנשה"
+    ]
+  },
+  {
+    "geonameId": 293729,
+    "displayName": "רגבה",
+    "searchNames": [
+      "Regba",
+      "רֶגְבָּה",
+      "רגבה"
+    ]
+  },
+  {
+    "geonameId": 293721,
+    "displayName": "רכסים",
+    "searchNames": [
+      "Rekhasim",
+      "רכסים"
+    ]
+  },
+  {
+    "geonameId": 293718,
+    "displayName": "רשפים",
+    "searchNames": [
+      "Reshafim",
+      "רְשָׁפִים",
+      "רשפים"
+    ]
+  },
+  {
+    "geonameId": 8199422,
+    "displayName": "רבבה",
+    "searchNames": [
+      "Revava",
+      "רְבָבָה",
+      "רבבה"
+    ]
+  },
+  {
+    "geonameId": 293725,
+    "displayName": "רחובות",
+    "searchNames": [
+      "Reẖovot",
+      "Rehovot",
+      "רחובות"
+    ]
+  },
+  {
+    "geonameId": 293704,
+    "displayName": "רינתיה",
+    "searchNames": [
+      "Rinnatya",
+      "רִנַּתְיָה",
+      "רינתיה",
+      "רנתיה"
+    ]
+  },
+  {
+    "geonameId": 293701,
+    "displayName": "רשפון",
+    "searchNames": [
+      "Rishpon",
+      "רִשְׁפּוֹן",
+      "רשפון"
+    ]
+  },
+  {
+    "geonameId": 293706,
+    "displayName": "ריחניה",
+    "searchNames": [
+      "Riẖaniya",
+      "Rihaniya",
+      "רִיחָנִיָּה",
+      "ריחניה"
+    ]
+  },
+  {
+    "geonameId": 293690,
+    "displayName": "ראש העין",
+    "searchNames": [
+      "Rosh Ha‘Ayin",
+      "Rosh Ha'Ayin",
+      "ראש העין"
+    ]
+  },
+  {
+    "geonameId": 293688,
+    "displayName": "ראש פינה",
+    "searchNames": [
+      "Rosh Pinna",
+      "ראש פינה",
+      "ראש פנה"
+    ]
+  },
+  {
+    "geonameId": 386194,
+    "displayName": "רומת אל-הייב",
+    "searchNames": [
+      "Rumat al-Hayb",
+      "רומת אל-הייב",
+      "רומת היב"
+    ]
+  },
+  {
+    "geonameId": 293679,
+    "displayName": "רומאנה",
+    "searchNames": [
+      "Rummāna",
+      "Rummana",
+      "רֻמָּנָה",
+      "רומאנה",
+      "רמון",
+      "רמנה"
+    ]
+  },
+  {
+    "geonameId": 293655,
+    "displayName": "סכנין",
+    "searchNames": [
+      "Sakhnīn",
+      "Sakhnin",
+      "סִכְנִין",
+      "סַחְ'נִין",
+      "סח’נין",
+      "סכנין"
+    ]
+  },
+  {
+    "geonameId": 386253,
+    "displayName": "סלאמה",
+    "searchNames": [
+      "Salama",
+      "סלאמה",
+      "סלמה"
+    ]
+  },
+  {
+    "geonameId": 293633,
+    "displayName": "סביון",
+    "searchNames": [
+      "Savyon",
+      "סַבְיוֹן",
+      "סביון"
+    ]
+  },
+  {
+    "geonameId": 293624,
+    "displayName": "שדי חמד",
+    "searchNames": [
+      "Sde H̱emed",
+      "Sde Hemed",
+      "שְׂדֵי חֶמֶד",
+      "שדה חמד",
+      "שדי חמד"
+    ]
+  },
+  {
+    "geonameId": 293620,
+    "displayName": "שדה נחמיה",
+    "searchNames": [
+      "Sde Neẖemya",
+      "Sde Nehemya",
+      "שְׂדֵה נְחֶמְיָה",
+      "שדה נחמיה"
+    ]
+  },
+  {
+    "geonameId": 293616,
+    "displayName": "שדה ורבורג",
+    "searchNames": [
+      "Sde Warburg",
+      "שְׂדֵה וַרְבּוּרְג",
+      "שדה ורבורג"
+    ]
+  },
+  {
+    "geonameId": 293615,
+    "displayName": "שדה יעקב",
+    "searchNames": [
+      "Sde Ya‘aqov",
+      "Sde Ya'aqov",
+      "שְׂדֵה יַעֲקֹב",
+      "שדה יעקב"
+    ]
+  },
+  {
+    "geonameId": 293617,
+    "displayName": "שדה עוזיהו",
+    "searchNames": [
+      "Sde ‘Uziyyahu",
+      "Sde 'Uziyyahu",
+      "שְׂדֵה עוֹזִיָּהוּ",
+      "שדה עוזיהו"
+    ]
+  },
+  {
+    "geonameId": 293619,
+    "displayName": "שדרות",
+    "searchNames": [
+      "Sderot",
+      "שדרות"
+    ]
+  },
+  {
+    "geonameId": 293608,
+    "displayName": "שדות ים",
+    "searchNames": [
+      "Sdot Yam",
+      "שְׂדוֹת יָם",
+      "שדות ים"
+    ]
+  },
+  {
+    "geonameId": 8184332,
+    "displayName": "שגב שלום",
+    "searchNames": [
+      "Segev Shalom",
+      "שֶׂגֶב שָׁלוֹם",
+      "שגב שלום",
+      "שקיב א סלם"
+    ]
+  },
+  {
+    "geonameId": 293543,
+    "displayName": "שבי ציון",
+    "searchNames": [
+      "Shave Tsiyyon",
+      "שָׁבֵי צִיּוֹן",
+      "שבי ציון"
+    ]
+  },
+  {
+    "geonameId": 293595,
+    "displayName": "שעב",
+    "searchNames": [
+      "Sha‘ab",
+      "Sha'ab",
+      "שַׁעַבּ",
+      "שאב",
+      "שעב"
+    ]
+  },
+  {
+    "geonameId": 293590,
+    "displayName": "שעלבים",
+    "searchNames": [
+      "Sha‘alvim",
+      "Sha'alvim",
+      "שַׁעַלְבִים",
+      "שעלבים"
+    ]
+  },
+  {
+    "geonameId": 293585,
+    "displayName": "שער אפרים",
+    "searchNames": [
+      "Sha‘ar Efrayim",
+      "Sha'ar Efrayim",
+      "שַׁעַר אֶפְרַיִם",
+      "שער אפרים"
+    ]
+  },
+  {
+    "geonameId": 293539,
+    "displayName": "שפרעם",
+    "searchNames": [
+      "Shefar‘am",
+      "Shefar'am",
+      "שְׁפַרְעָם",
+      "שפרעם"
+    ]
+  },
+  {
+    "geonameId": 293538,
+    "displayName": "שפיים",
+    "searchNames": [
+      "Shefayim",
+      "שְׁפָיִים",
+      "שפיים"
+    ]
+  },
+  {
+    "geonameId": 386042,
+    "displayName": "שיבלי",
+    "searchNames": [
+      "Shibli",
+      "שבלי",
+      "שיבלי"
+    ]
+  },
+  {
+    "geonameId": 12156807,
+    "displayName": "שבלי - אום אל-גנם",
+    "searchNames": [
+      "Shibli–Umm al-Ghanam",
+      "Shibli-Umm al-Ghanam",
+      "שִׁבְּלִי-אֻם אל-עַ'נַם",
+      "שבלי - אום אל-גנם"
+    ]
+  },
+  {
+    "geonameId": 8264691,
+    "displayName": "שימשית",
+    "searchNames": [
+      "Shimshit",
+      "שִׁמְשִׁית",
+      "שימשית",
+      "שמשית"
+    ]
+  },
+  {
+    "geonameId": 293522,
+    "displayName": "שלומי",
+    "searchNames": [
+      "Shlomi",
+      "שלומי"
+    ]
+  },
+  {
+    "geonameId": 8428283,
+    "displayName": "שוהם",
+    "searchNames": [
+      "Shoham",
+      "שהם",
+      "שוהם"
+    ]
+  },
+  {
+    "geonameId": 293476,
+    "displayName": "שורש",
+    "searchNames": [
+      "Shoresh",
+      "שורש",
+      "שרש"
+    ]
+  },
+  {
+    "geonameId": 293508,
+    "displayName": "שתולים",
+    "searchNames": [
+      "Shtulim",
+      "ביתניה הדרומית",
+      "שְׁתוּלִים",
+      "שתולים"
+    ]
+  },
+  {
+    "geonameId": 293455,
+    "displayName": "סתרייה",
+    "searchNames": [
+      "Sitriyya",
+      "סִתְרִיָה",
+      "סתריה",
+      "סתרייה"
+    ]
+  },
+  {
+    "geonameId": 293657,
+    "displayName": "סאג'ור",
+    "searchNames": [
+      "Sājūr",
+      "Sajur",
+      "סָג'וּר",
+      "סאג'ור",
+      "סג’ור"
+    ]
+  },
+  {
+    "geonameId": 293449,
+    "displayName": "סולם",
+    "searchNames": [
+      "Sūlam",
+      "Sulam",
+      "סולם",
+      "שונם"
+    ]
+  },
+  {
+    "geonameId": 295131,
+    "displayName": "א טיבה",
+    "searchNames": [
+      "Taiyiba",
+      "א טיבה",
+      "טַּיִּבָּה",
+      "טיבה",
+      "טייבה (בעמק)"
+    ]
+  },
+  {
+    "geonameId": 8261862,
+    "displayName": "טל-אל",
+    "searchNames": [
+      "Tal El",
+      "טַל-אֵל",
+      "טל אל"
+    ]
+  },
+  {
+    "geonameId": 293431,
+    "displayName": "טל שחר",
+    "searchNames": [
+      "Tal Shaẖar",
+      "Tal Shahar",
+      "טַל שַׁחַר",
+      "טל שחר"
+    ]
+  },
+  {
+    "geonameId": 8199392,
+    "displayName": "טלמון",
+    "searchNames": [
+      "Talmon",
+      "טַלְמוֹן",
+      "טלמון"
+    ]
+  },
+  {
+    "geonameId": 293426,
+    "displayName": "טמרה",
+    "searchNames": [
+      "Tamra",
+      "טמרה",
+      "תמרה"
+    ]
+  },
+  {
+    "geonameId": 293354,
+    "displayName": "תל מונד",
+    "searchNames": [
+      "Tel Mond",
+      "תל מונד"
+    ]
+  },
+  {
+    "geonameId": 163684,
+    "displayName": "תל קציר",
+    "searchNames": [
+      "Tel Qatsir",
+      "קָצִיר",
+      "תל קציר"
+    ]
+  },
+  {
+    "geonameId": 8310136,
+    "displayName": "תל שבע",
+    "searchNames": [
+      "Tel Sheva‘",
+      "Tel Sheva'",
+      "תֵּל שֶׁבַע",
+      "תל א סבע",
+      "תל שבע"
+    ]
+  },
+  {
+    "geonameId": 293336,
+    "displayName": "תל יצחק",
+    "searchNames": [
+      "Tel Yitsẖaq",
+      "Tel Yitshaq",
+      "תֵּל יִצְחָק",
+      "תל יצחק"
+    ]
+  },
+  {
+    "geonameId": 293410,
+    "displayName": "תל עדשים",
+    "searchNames": [
+      "Tel ‘Adashim",
+      "Tel 'Adashim",
+      "תֵּל עֲדָשִׁים",
+      "תל עדשים"
+    ]
+  },
+  {
+    "geonameId": 293319,
+    "displayName": "תפרח",
+    "searchNames": [
+      "Tifraẖ",
+      "Tifrah",
+      "תִּפְרַח",
+      "תפרח"
+    ]
+  },
+  {
+    "geonameId": 293310,
+    "displayName": "תמרת",
+    "searchNames": [
+      "Timrat",
+      "תמרת"
+    ]
+  },
+  {
+    "geonameId": 12156768,
+    "displayName": "תראבין א-צאנע",
+    "searchNames": [
+      "Tirabin al-Sana",
+      "תראבין א-צאנע",
+      "תרבין א-צאנע (יישוב)"
+    ]
+  },
+  {
+    "geonameId": 293308,
+    "displayName": "טירת כרמל",
+    "searchNames": [
+      "Tirat Karmel",
+      "טירת כרמל"
+    ]
+  },
+  {
+    "geonameId": 293305,
+    "displayName": "טירת יהודה",
+    "searchNames": [
+      "Tirat Yehuda",
+      "טירת יהודה",
+      "טירת יהידה"
+    ]
+  },
+  {
+    "geonameId": 293092,
+    "displayName": "כפר אוריה ב",
+    "searchNames": [
+      "Tselafon",
+      "כפר אוריה ב",
+      "צְלָפוֹן",
+      "צלפון"
+    ]
+  },
+  {
+    "geonameId": 293057,
+    "displayName": "ציפורי",
+    "searchNames": [
+      "Tsippori",
+      "ציפורי",
+      "צפורי"
+    ]
+  },
+  {
+    "geonameId": 293038,
+    "displayName": "צופית",
+    "searchNames": [
+      "Tsofit",
+      "צופית"
+    ]
+  },
+  {
+    "geonameId": 293080,
+    "displayName": "צרופה",
+    "searchNames": [
+      "Tsrufa",
+      "צְרוּפָה",
+      "צרופה"
+    ]
+  },
+  {
+    "geonameId": 293020,
+    "displayName": "צור הדסה",
+    "searchNames": [
+      "Tsur Hadassa",
+      "TsurHadassa",
+      "צור הדסה"
+    ]
+  },
+  {
+    "geonameId": 11979772,
+    "displayName": "צור יצחק",
+    "searchNames": [
+      "Tsur Itshak",
+      "צוּר יִצְחָק",
+      "צור יצחק"
+    ]
+  },
+  {
+    "geonameId": 293014,
+    "displayName": "צור משה",
+    "searchNames": [
+      "Tsur Moshe",
+      "צור משה"
+    ]
+  },
+  {
+    "geonameId": 293019,
+    "displayName": "צוריאל",
+    "searchNames": [
+      "Tsuri’el",
+      "Tsuri'el",
+      "צוריאל"
+    ]
+  },
+  {
+    "geonameId": 293298,
+    "displayName": "טובא-זנגריה",
+    "searchNames": [
+      "Tūbā Zangarīya",
+      "Tuba Zangariya",
+      "טוּבָּא-זַנְגָרִיָה",
+      "טובא זנגריה",
+      "טובה זנר'רייה"
+    ]
+  },
+  {
+    "geonameId": 293291,
+    "displayName": "אודים",
+    "searchNames": [
+      "Udim",
+      "אודים"
+    ]
+  },
+  {
+    "geonameId": 12156429,
+    "displayName": "אום בטין",
+    "searchNames": [
+      "Umm Batin",
+      "אום בטין"
+    ]
+  },
+  {
+    "geonameId": 293286,
+    "displayName": "אם אל פחם",
+    "searchNames": [
+      "Umm el Faḥm",
+      "Umm el Fahm",
+      "אם אל פחם"
+    ]
+  },
+  {
+    "geonameId": 293284,
+    "displayName": "אום אל-קוטוף",
+    "searchNames": [
+      "Umm el Quṭūf",
+      "Umm el Qutuf",
+      "אום אל-קוטוף",
+      "אם אל קטוף"
+    ]
+  },
+  {
+    "geonameId": 7498240,
+    "displayName": "מערב ירושלים",
+    "searchNames": [
+      "West Jerusalem",
+      "מערב ירושלים"
+    ]
+  },
+  {
+    "geonameId": 293262,
+    "displayName": "יד בנימין",
+    "searchNames": [
+      "Yad Binyamin",
+      "יַד בִּנְיָמִין",
+      "יד בנימין",
+      "מרכז חנוכי"
+    ]
+  },
+  {
+    "geonameId": 293256,
+    "displayName": "יד רמב\"ם",
+    "searchNames": [
+      "Yad Rambam",
+      "יד רמב’’ם"
+    ]
+  },
+  {
+    "geonameId": 293248,
+    "displayName": "יגור",
+    "searchNames": [
+      "Yagur",
+      "יגור"
+    ]
+  },
+  {
+    "geonameId": 11979655,
+    "displayName": "ינוח-ג'ת",
+    "searchNames": [
+      "Yanuah Jat",
+      "יָנוּחַ-גַ'תּ",
+      "ינוח ג'ת"
+    ]
+  },
+  {
+    "geonameId": 12156671,
+    "displayName": "יאנוח-ג'ת",
+    "searchNames": [
+      "Yanuh-Jat",
+      "יאנוח-ג'ת"
+    ]
+  },
+  {
+    "geonameId": 293231,
+    "displayName": "ירחיב",
+    "searchNames": [
+      "Yarẖiv",
+      "Yarhiv",
+      "יַרְחִיב",
+      "ירחיב"
+    ]
+  },
+  {
+    "geonameId": 293228,
+    "displayName": "ישרש",
+    "searchNames": [
+      "Yashresh",
+      "יַשְׁרֵשׁ",
+      "ישרש"
+    ]
+  },
+  {
+    "geonameId": 293220,
+    "displayName": "יבנאל",
+    "searchNames": [
+      "Yavne’el",
+      "Yavne'el",
+      "בית גן",
+      "יבנאל",
+      "משמר השלושה"
+    ]
+  },
+  {
+    "geonameId": 293222,
+    "displayName": "יבנה",
+    "searchNames": [
+      "Yavné",
+      "Yavne",
+      "יבנה"
+    ]
+  },
+  {
+    "geonameId": 293207,
+    "displayName": "יהוד",
+    "searchNames": [
+      "Yehud Monosson",
+      "יהוד"
+    ]
+  },
+  {
+    "geonameId": 10227184,
+    "displayName": "יהוד-מונוסון",
+    "searchNames": [
+      "Yehud-Monosson"
+    ]
+  },
+  {
+    "geonameId": 293203,
+    "displayName": "ירוחם",
+    "searchNames": [
+      "Yeroẖam",
+      "Yeroham",
+      "ירוחם",
+      "ירחם"
+    ]
+  },
+  {
+    "geonameId": 293191,
+    "displayName": "יסוד המעלה",
+    "searchNames": [
+      "Yesud HaMa‘ala",
+      "Yesud HaMa'ala",
+      "יְסוּד הַמַּעֲלָ",
+      "יְסוּד הַמַּעֲלָה",
+      "יסוד המעלה"
+    ]
+  },
+  {
+    "geonameId": 293187,
+    "displayName": "יפעת",
+    "searchNames": [
+      "Yif‘at",
+      "Yif'at",
+      "יִפְעַת",
+      "יפעת"
+    ]
+  },
+  {
+    "geonameId": 293182,
+    "displayName": "ינון",
+    "searchNames": [
+      "Yinnon",
+      "יִנּוֹן",
+      "ינון",
+      "מסמיה ג"
+    ]
+  },
+  {
+    "geonameId": 293181,
+    "displayName": "ירכא",
+    "searchNames": [
+      "Yirkā",
+      "Yirka",
+      "יִרְכָּא",
+      "ירכא"
+    ]
+  },
+  {
+    "geonameId": 11979661,
+    "displayName": "יקנעם",
+    "searchNames": [
+      "Yoqneam",
+      "יָקְנְעָם",
+      "יקנעם - מושבה"
+    ]
+  },
+  {
+    "geonameId": 293153,
+    "displayName": "יקנעם עילית",
+    "searchNames": [
+      "Yoqne‘am ‘Illit",
+      "Yoqne'am 'Illit",
+      "יָקְנְעָם עילית",
+      "יוקנעם עילית",
+      "יקנעם עלית"
+    ]
+  },
+  {
+    "geonameId": 386266,
+    "displayName": "יובלים",
+    "searchNames": [
+      "Yuvallim",
+      "יוּבַלִּים",
+      "יובלים"
+    ]
+  },
+  {
+    "geonameId": 293254,
+    "displayName": "יפיע",
+    "searchNames": [
+      "Yāfā",
+      "Yafa",
+      "יפא",
+      "יפיע"
+    ]
+  },
+  {
+    "geonameId": 293126,
+    "displayName": "זלפה",
+    "searchNames": [
+      "Zalafa",
+      "זלפה"
+    ]
+  },
+  {
+    "geonameId": 8264669,
+    "displayName": "זרזיר",
+    "searchNames": [
+      "Zarzir",
+      "זרזיר"
+    ]
+  },
+  {
+    "geonameId": 293094,
+    "displayName": "זכריה",
+    "searchNames": [
+      "Zekharya",
+      "זְכַרְיָה",
+      "זכריה"
+    ]
+  },
+  {
+    "geonameId": 8142386,
+    "displayName": "זמר",
+    "searchNames": [
+      "Zemer",
+      "זמר",
+      "זמר‎"
+    ]
+  },
+  {
+    "geonameId": 293078,
+    "displayName": "זיתן",
+    "searchNames": [
+      "Zetan",
+      "זֵיתָן",
+      "זיתן"
+    ]
+  },
+  {
+    "geonameId": 293067,
+    "displayName": "זיכרון יעקב",
+    "searchNames": [
+      "Zikhron Ya‘aqov",
+      "Zikhron Ya'aqov",
+      "זִכְרוֹן יַעֲקֹב",
+      "זיכרון יעקב",
+      "זכרון יעקב"
+    ]
+  },
+  {
+    "geonameId": 293420,
+    "displayName": "מעלות-תרשיחא",
+    "searchNames": [
+      "maalot Tarshīhā",
+      "maalot Tarshiha",
+      "מַעֲלוֹת-תַּרְשִׁיחָא",
+      "מעלות תרשיחא"
+    ]
+  },
+  {
+    "geonameId": 295277,
+    "displayName": "אילת",
+    "searchNames": [
+      "Eilat",
+      "אילת"
+    ]
+  },
+  {
+    "geonameId": 295629,
+    "displayName": "אשדוד",
+    "searchNames": [
+      "Ashdod",
+      "אשדוד"
+    ]
+  },
+  {
+    "geonameId": 295620,
+    "displayName": "אשקלון",
+    "searchNames": [
+      "Ashkelon",
+      "אשקלון"
+    ]
+  },
+  {
+    "geonameId": 295530,
+    "displayName": "באר שבע",
+    "searchNames": [
+      "Beersheba",
+      "באר שבע"
+    ]
+  },
+  {
+    "geonameId": 295328,
+    "displayName": "דימונה",
+    "searchNames": [
+      "Dimona",
+      "דימונה"
+    ]
+  },
+  {
+    "geonameId": 294946,
+    "displayName": "חדרה",
+    "searchNames": [
+      "Hadera",
+      "חדרה"
+    ]
+  },
+  {
+    "geonameId": 294801,
+    "displayName": "חיפה",
+    "searchNames": [
+      "Haifa",
+      "חיפה",
+      "חפה"
+    ]
+  },
+  {
+    "geonameId": 293322,
+    "displayName": "טבריה",
+    "searchNames": [
+      "Tiberias",
+      "טבריה"
+    ]
+  },
+  {
+    "geonameId": 281184,
+    "displayName": "ירושלים",
+    "searchNames": [
+      "Jerusalem",
+      "אֵילִיָּה קַפִּיטוֹלִינָה",
+      "הַקֹּדֶשׁ",
+      "יְבוּס",
+      "יְרוּשְׁלֶם",
+      "יְרוּשָׁלַיִם",
+      "יְרוּשָׁלַםִ",
+      "יְרוּשָׁלָםִ",
+      "יבוס",
+      "ירושלים",
+      "ירושלם",
+      "מוֹרִיָּה",
+      "מוריה",
+      "צִיּוֹן",
+      "ציון",
+      "שָׁלֵם",
+      "שלם"
+    ]
+  },
+  {
+    "geonameId": 294098,
+    "displayName": "נצרת",
+    "searchNames": [
+      "Nazareth",
+      "נצרת"
+    ]
+  },
+  {
+    "geonameId": 294071,
+    "displayName": "נתניה",
+    "searchNames": [
+      "Netanya",
+      "נתניה"
+    ]
+  },
+  {
+    "geonameId": 295740,
+    "displayName": "עפולה",
+    "searchNames": [
+      "Afula",
+      "עפולה"
+    ]
+  },
+  {
+    "geonameId": 293100,
+    "displayName": "צפת",
+    "searchNames": [
+      "Safed",
+      "צפת"
+    ]
+  },
+  {
+    "geonameId": 293703,
+    "displayName": "ראשון לציון",
+    "searchNames": [
+      "Rishon LeTsiyyon",
+      "ראשון לציון"
+    ]
+  },
+  {
+    "geonameId": 293788,
+    "displayName": "רמת גן",
+    "searchNames": [
+      "Ramat Gan",
+      "רמת גן"
+    ]
+  },
+  {
+    "geonameId": 293397,
+    "displayName": "תל אביב-יפו",
+    "searchNames": [
+      "Tel Aviv",
+      "tel־ʼabiyb-yapwo",
+      "תֵּל־אָבִיב–יָפוֹ",
+      "תל אביב",
+      "תל אביב-יפו"
+    ]
+  },
+  {
+    "geonameId": 294666,
+    "displayName": "חורפיש",
+    "searchNames": [
+      "Ḥurfeish",
+      "Hurfeish",
+      "חורפיש",
+      "חרפיש"
+    ]
+  },
+  {
+    "geonameId": 293648,
+    "displayName": "ס'נדלה",
+    "searchNames": [
+      "Ṣandala",
+      "Sandala",
+      "ס'נדלה",
+      "סַנְדַלָה",
+      "צַנְדַלָה",
+      "צנדלה"
+    ]
+  },
+  {
+    "geonameId": 8265550,
+    "displayName": "עדי",
+    "searchNames": [
+      "‘Adi",
+      "'Adi",
+      "עֲדִי",
+      "עדי"
+    ]
+  },
+  {
+    "geonameId": 295655,
+    "displayName": "עארה-ערערה",
+    "searchNames": [
+      "‘Ara-‘Ar‘ara",
+      "`Ara-`Ar`ara",
+      "עַרְעָרָה",
+      "עארה-ערערה",
+      "ערערה"
+    ]
+  },
+  {
+    "geonameId": 8066409,
+    "displayName": "עראמשה",
+    "searchNames": [
+      "‘Aramsha",
+      "'Aramsha",
+      "עַרַבּ אל-עַרָמִשָׁה",
+      "עראמשה",
+      "ערמשה"
+    ]
+  },
+  {
+    "geonameId": 295635,
+    "displayName": "ערוגות",
+    "searchNames": [
+      "‘Arugot",
+      "'Arugot",
+      "עֲרוּגוֹת",
+      "ערוגות"
+    ]
+  },
+  {
+    "geonameId": 8374203,
+    "displayName": "ערערה בנגב",
+    "searchNames": [
+      "‘Ar‘ara BaNegev",
+      "'Ar'ara BaNegev",
+      "עַרְעָרָה בַּנֶּגֶב",
+      "ערערה בנגב"
+    ]
+  },
+  {
+    "geonameId": 293605,
+    "displayName": "עצמון שגב",
+    "searchNames": [
+      "‘Atsmon Segev",
+      "'Atsmon Segev",
+      "עַצְמוֹן",
+      "עצמון שגב",
+      "שגב"
+    ]
+  },
+  {
+    "geonameId": 295582,
+    "displayName": "עזריקם",
+    "searchNames": [
+      "‘Azriqam",
+      "'Azriqam",
+      "עַזְרִיקָם",
+      "עזריקם"
+    ]
+  },
+  {
+    "geonameId": 295291,
+    "displayName": "עילבון",
+    "searchNames": [
+      "‘Eilabun",
+      "'Eilabun",
+      "עֵילַבּוּ",
+      "עַילַבּוּן",
+      "עילבון"
+    ]
+  },
+  {
+    "geonameId": 295285,
+    "displayName": "עין מאהל",
+    "searchNames": [
+      "‘Ein Māhil",
+      "'Ein Mahil",
+      "עֵין מָהִל",
+      "עין מאהל",
+      "עין מהל"
+    ]
+  },
+  {
+    "geonameId": 8183198,
+    "displayName": "עין נקובא",
+    "searchNames": [
+      "‘Ein Naqūbā",
+      "'Ein Naquba",
+      "עֵין נַקוּבָּא",
+      "עין נקובא"
+    ]
+  },
+  {
+    "geonameId": 172119,
+    "displayName": "עין קיניא",
+    "searchNames": [
+      "‘Ein Qunīya",
+      "'Ein Quniya",
+      "עין קיניא",
+      "עין קניה"
+    ]
+  },
+  {
+    "geonameId": 295284,
+    "displayName": "עין ראפה",
+    "searchNames": [
+      "‘Ein Rāfa",
+      "'Ein Rafa",
+      "עין ראפה",
+      "עין רפה"
+    ]
+  },
+  {
+    "geonameId": 295225,
+    "displayName": "עין אילה",
+    "searchNames": [
+      "‘En Ayyala",
+      "'En Ayyala",
+      "עֵין אַיָּלָה",
+      "עין אילה"
+    ]
+  },
+  {
+    "geonameId": 295224,
+    "displayName": "עין בוקק",
+    "searchNames": [
+      "‘En Boqeq",
+      "`En Boqeq",
+      "עין בוקק"
+    ]
+  },
+  {
+    "geonameId": 295223,
+    "displayName": "עין דור",
+    "searchNames": [
+      "‘En Dor",
+      "'En Dor",
+      "עֵין דּוֹר",
+      "עין דור"
+    ]
+  },
+  {
+    "geonameId": 295181,
+    "displayName": "עין יעקב",
+    "searchNames": [
+      "‘En Ya‘aqov",
+      "'En Ya'aqov",
+      "עֵין יַעֲקֹב",
+      "עין יעקב"
+    ]
+  },
+  {
+    "geonameId": 294654,
+    "displayName": "עלוט",
+    "searchNames": [
+      "‘Ilūṭ",
+      "'Ilut",
+      "עִלּוּט",
+      "עילוט",
+      "עלוט"
+    ]
+  },
+  {
+    "geonameId": 294642,
+    "displayName": "עספיא",
+    "searchNames": [
+      "‘Isfiyā",
+      "'Isfiya",
+      "חוסיפה",
+      "עספיא"
+    ]
+  },
+  {
+    "geonameId": 293985,
+    "displayName": "עולש",
+    "searchNames": [
+      "‘Olesh",
+      "'Olesh",
+      "עֹלֶשׁ",
+      "עולש",
+      "עלש"
+    ]
+  },
+  {
+    "geonameId": 293982,
+    "displayName": "עומר",
+    "searchNames": [
+      "‘Omer",
+      "'Omer",
+      "עֹמֶר",
+      "עומר",
+      "עמר"
+    ]
+  },
+  {
+    "geonameId": 293273,
+    "displayName": "עזיר",
+    "searchNames": [
+      "‘Uzayr",
+      "'Uzayr",
+      "עֻזֵיר",
+      "עוזייר",
+      "עזיר"
+    ]
+  }
+]

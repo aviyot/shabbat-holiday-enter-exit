@@ -4,39 +4,46 @@
 
 html,
 body {
-  height: 100%;
-  font-size: 16px;
+  min-height: 100%;
   margin: 0;
   padding: 0;
 }
 
+html {
+  font-size: 16px;
+}
+
 body {
-  background-color: #000;
+  background-color: #1d1714;
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("/cover.jpg");
+    linear-gradient(rgba(24, 19, 17, 0.88), rgba(24, 19, 17, 0.94)),
+    url("/cover.jpg");
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
-  font-family: sans-serif;
-  color: white;
+  color: #f8f2e8;
+  font-family: "Noto Sans Hebrew", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f5c77a;
+  outline-offset: 3px;
 }
 
 a {
-  color: inherit;
+  color: #f3cf96;
 }
 
-a:visited {
-  color: white;
-}
-
-@media only screen and (max-width: 360px) {
-  html {
-    font-size: 12px;
-  }
-}
-
-@media only screen and (max-width: 260px) {
-  html {
-    font-size: 8px;
-  }
+a:hover {
+  color: #fff0d4;
 }

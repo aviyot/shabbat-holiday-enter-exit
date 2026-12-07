@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sh-time.vercel.app"),
   title: "כניסת ויציאת שבת וחג",
   description:
-    "זמני כניסה ויציאת שבתות וחגים לערים ירושלים, תל אביב, באר שבע וחיפה",
+    "זמני כניסה ויציאת שבתות וחגים בערים ויישובים בישראל",
   keywords: [
     "שבת",
     "חג",
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     "תל אביב",
     "פרשת שבוע",
     "זמני שבת",
+    "יישובים בישראל",
   ],
   manifest: "/manifest.webmanifest",
   icons: {
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "כניסת ויציאת שבת וחג",
     description:
-      "זמני כניסה ויציאת שבתות וחגים לערים ירושלים, תל אביב, באר שבע וחיפה",
+      "זמני כניסה ויציאת שבתות וחגים בערים ויישובים בישראל",
     locale: "he_IL",
     type: "website",
     url: "/",
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1976d2",
+  themeColor: "#1d1714",
 };
 
 export default function RootLayout({
@@ -81,7 +82,6 @@ export default function RootLayout({
           minHeight: "100dvh",
           rowGap: "8px",
           textAlign: "right",
-          color: "white",
         }}
       >
         {children}
