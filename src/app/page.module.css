@@ -113,7 +113,8 @@
   overflow: hidden;
   border: 1px solid #69503c;
   border-radius: 1rem;
-  background-color: #2a211c;
+  background-color: rgba(42, 33, 28, 0.72);
+  backdrop-filter: blur(6px);
 }
 
 .timesTable {
@@ -183,7 +184,8 @@
   padding: clamp(1rem, 3vw, 1.35rem);
   border: 1px solid #69503c;
   border-radius: 1rem;
-  background-color: #2a211c;
+  background-color: rgba(42, 33, 28, 0.72);
+  backdrop-filter: blur(6px);
 }
 
 .cityPickerLabel {
@@ -330,7 +332,8 @@
   padding: 1rem;
   border: 1px solid #9a7259;
   border-radius: 0.75rem;
-  background-color: #33251e;
+  background-color: rgba(51, 37, 30, 0.72);
+  backdrop-filter: blur(6px);
   text-align: center;
 }
 
