@@ -16,7 +16,7 @@ html {
 body {
   background-color: #1d1714;
   background-image:
-    linear-gradient(rgba(24, 19, 17, 0.88), rgba(24, 19, 17, 0.94)),
+    linear-gradient(rgba(24, 19, 17, 0.7), rgba(24, 19, 17, 0.78)),
     url("/cover.jpg");
   background-position: center;
   background-size: cover;
