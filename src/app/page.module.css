@@ -113,7 +113,7 @@
   overflow: hidden;
   border: 1px solid #69503c;
   border-radius: 1rem;
-  background-color: rgba(42, 33, 28, 0.72);
+  background-color: rgba(42, 33, 28, 0.4);
   backdrop-filter: blur(6px);
 }
 
@@ -131,7 +131,7 @@
 }
 
 .timesTable thead th {
-  background-color: #3a2c23;
+  background-color: rgba(58, 44, 35, 0.35);
   color: #f5d6a5;
   font-size: 0.9rem;
   font-weight: 700;
@@ -159,7 +159,7 @@
 .timesTable .cityGroupHeader {
   padding-block: 0.55rem;
   border-top: 2px solid #a87b49;
-  background-color: #3a2c23;
+  background-color: rgba(58, 44, 35, 0.35);
   color: #f5d6a5;
   font-size: 0.85rem;
   font-weight: 700;
@@ -184,7 +184,7 @@
   padding: clamp(1rem, 3vw, 1.35rem);
   border: 1px solid #69503c;
   border-radius: 1rem;
-  background-color: rgba(42, 33, 28, 0.72);
+  background-color: rgba(42, 33, 28, 0.4);
   backdrop-filter: blur(6px);
 }
 
@@ -332,7 +332,7 @@
   padding: 1rem;
   border: 1px solid #9a7259;
   border-radius: 0.75rem;
-  background-color: rgba(51, 37, 30, 0.72);
+  background-color: rgba(51, 37, 30, 0.4);
   backdrop-filter: blur(6px);
   text-align: center;
 }
