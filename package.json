@@ -10,14 +10,16 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "next": "16.5.0",
-    "next-pwa": "^5.6.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@serwist/turbopack": "^9.6.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "^0.28.2",
+    "serwist": "^9.6.0",
     "typescript": "^5"
   },
   "pnpm": {

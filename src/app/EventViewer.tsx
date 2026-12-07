@@ -8,6 +8,7 @@ import israeliCities from "@/lib/israeliCities.json";
 import type { IsraeliCity, IsraeliCityTimes, ShabatEnteExit } from "@/lib/types";
 import { formatHM } from "@/lib/hm";
 import { toHebWeek } from "@/lib/hebWeek";
+import { APP_UPDATING_EVENT, UPDATE_CITIES_KEY } from "./ServiceWorkerRegistration";
 
 const LS_KEY = "shabatHolidyTime";
 const LS_KEY_DATE = "shabatHolidyTime_lastUpdate";
@@ -112,6 +113,28 @@ export default function EventViewer({ records: serverRecords }: Props) {
   const [manualShareText, setManualShareText] = useState("");
 
   useEffect(() => {
+    let updateCityIds: number[] | undefined;
+    try {
+      const savedForUpdate = sessionStorage.getItem(UPDATE_CITIES_KEY);
+      if (savedForUpdate !== null) {
+        sessionStorage.removeItem(UPDATE_CITIES_KEY);
+        const parsed: unknown = JSON.parse(savedForUpdate);
+        if (
+          !Array.isArray(parsed) ||
+          !parsed.every(
+            (id): id is number =>
+              typeof id === "number" && Number.isInteger(id) && cityById.has(id),
+          )
+        ) {
+          throw new Error("Invalid cities saved for an application update");
+        }
+        updateCityIds = [...new Set(parsed)];
+      }
+    } catch (error) {
+      console.error("Failed to restore cities after application update", error);
+      setRememberCityError("לא ניתן לשחזר את היישובים לאחר עדכון האפליקציה.");
+    }
+
     try {
       const storedCity = localStorage.getItem(REMEMBERED_CITY_KEY);
       if (storedCity !== null) {
@@ -135,6 +158,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
       console.error("Failed to load remembered cities", error);
       setRememberCityError("לא ניתן לטעון את היישובים השמורים במכשיר.");
     }
+    if (updateCityIds) setSelectedCityIds(updateCityIds);
 
     try {
       const storedCities = localStorage.getItem(RECENT_CITIES_KEY);
@@ -214,6 +238,19 @@ export default function EventViewer({ records: serverRecords }: Props) {
     setDataLoaded(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    function saveCitiesForUpdate() {
+      try {
+        sessionStorage.setItem(UPDATE_CITIES_KEY, JSON.stringify(selectedCityIds));
+      } catch (error) {
+        console.error("Failed to preserve cities before application update", error);
+      }
+    }
+
+    window.addEventListener(APP_UPDATING_EVENT, saveCitiesForUpdate);
+    return () => window.removeEventListener(APP_UPDATING_EVENT, saveCitiesForUpdate);
+  }, [selectedCityIds]);
 
   const eventPosition = eventIndex - futureEventIndex;
   const currentEvent = records[eventIndex];
