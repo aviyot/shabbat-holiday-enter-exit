@@ -243,20 +243,6 @@
   border-radius: 2rem;
 }
 
-.rememberCity {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  cursor: pointer;
-}
-
-.rememberCity input {
-  width: 1.15rem;
-  height: 1.15rem;
-  margin: 0;
-  accent-color: #e7b66f;
-}
-
 .clearCityButton {
   align-self: flex-start;
 }

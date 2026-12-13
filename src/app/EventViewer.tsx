@@ -100,7 +100,6 @@ export default function EventViewer({ records: serverRecords }: Props) {
   const [cityStorageError, setCityStorageError] = useState("");
   const [citySearch, setCitySearch] = useState("");
   const [selectedCityIds, setSelectedCityIds] = useState<number[]>([]);
-  const [rememberCity, setRememberCity] = useState(false);
   const [rememberCityError, setRememberCityError] = useState("");
   const [recentCityIds, setRecentCityIds] = useState<number[]>([]);
   const [cityTimesById, setCityTimesById] = useState<Record<number, CityTimesResult>>({});
@@ -151,14 +150,16 @@ export default function EventViewer({ records: serverRecords }: Props) {
         ) {
           throw new Error("Invalid remembered cities");
         }
-        setRememberCity(true);
         setSelectedCityIds([...new Set(ids)]);
       }
     } catch (error) {
       console.error("Failed to load remembered cities", error);
       setRememberCityError("לא ניתן לטעון את היישובים השמורים במכשיר.");
     }
-    if (updateCityIds) setSelectedCityIds(updateCityIds);
+    if (updateCityIds) {
+      setSelectedCityIds(updateCityIds);
+      saveRememberedCities(updateCityIds);
+    }
 
     try {
       const storedCities = localStorage.getItem(RECENT_CITIES_KEY);
@@ -362,29 +363,13 @@ export default function EventViewer({ records: serverRecords }: Props) {
     }
   }
 
-  function changeRememberCity(enabled: boolean) {
-    if (enabled) {
-      if (saveRememberedCities(selectedCityIds)) setRememberCity(true);
-      return;
-    }
-
-    try {
-      localStorage.removeItem(REMEMBERED_CITY_KEY);
-      setRememberCity(false);
-      setRememberCityError("");
-    } catch (error) {
-      console.error("Failed to remove remembered cities", error);
-      setRememberCityError("לא ניתן לבטל את שמירת היישובים במכשיר.");
-    }
-  }
-
   function chooseCity(city: IsraeliCity) {
     setShareMessage("");
     setManualShareText("");
     if (!selectedCityIds.includes(city.geonameId)) {
       const updatedSelected = [...selectedCityIds, city.geonameId];
       setSelectedCityIds(updatedSelected);
-      if (rememberCity) saveRememberedCities(updatedSelected);
+      saveRememberedCities(updatedSelected);
     }
     setCitySearch("");
     const updatedIds = [
@@ -404,7 +389,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
   function removeSelectedCity(cityId: number) {
     const updatedSelected = selectedCityIds.filter((id) => id !== cityId);
     setSelectedCityIds(updatedSelected);
-    if (rememberCity) saveRememberedCities(updatedSelected);
+    saveRememberedCities(updatedSelected);
     setShareMessage("");
     setManualShareText("");
   }
@@ -614,15 +599,13 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
               </div>
             )}
             <div className={styles.cityPicker}>
-              <label className={styles.cityPickerLabel} htmlFor="city-search">
-                חפש עיר או יישוב להשוואה
-              </label>
               <input
                 id="city-search"
                 className={styles.citySearchInput}
                 type="search"
                 autoComplete="off"
                 placeholder="חפש יישוב בישראל"
+                aria-label="חפש יישוב בישראל"
                 value={citySearch}
                 onChange={(event) => setCitySearch(event.target.value)}
               />
@@ -664,14 +647,6 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
                   ))}
                 </div>
               )}
-              <label className={styles.rememberCity}>
-                <input
-                  type="checkbox"
-                  checked={rememberCity}
-                  onChange={(event) => changeRememberCity(event.target.checked)}
-                />
-                <span>זכור את היישובים הנבחרים לאחר רענון</span>
-              </label>
               {cityStorageError && (
                 <p className={styles.cityError} role="status">
                   {cityStorageError}
@@ -682,18 +657,6 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
                   {rememberCityError}
                 </p>
               )}
-              <p className={styles.cityHelp}>
-                ארבע הערים הקבועות הן ממשרד הדתות. היישובים שנבחרו מתווספים
-                לשורות נפרדות, וזמניהם מחושבים על ידי{" "}
-                <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">
-                  Hebcal
-                </a>
-                . רשימת היישובים מבוססת על{" "}
-                <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">
-                  GeoNames
-                </a>
-                .
-              </p>
             </div>
           </section>
         ) : (
@@ -727,13 +690,25 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
           </span>
           <a
             className={styles.hLink}
-            href="https://data.gov.il/he/datasets?orgs=religion-office"
+            href="https://data.gov.il/he/datasets/religion-office/my_dataset"
             target="_blank"
             rel="noopener noreferrer"
           >
             המשרד לשירותי הדת
           </a>
           {fromLocal && <span> (עותק שמור במכשיר; לא ניתן לטעון מידע מהשרת)</span>}
+          <p className={styles.cityHelp}>
+            ארבע הערים הקבועות הן ממשרד הדתות. היישובים שנבחרו מתווספים
+            לשורות נפרדות, וזמניהם מחושבים על ידי{" "}
+            <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">
+              Hebcal
+            </a>
+            . רשימת היישובים מבוססת על{" "}
+            <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">
+              GeoNames
+            </a>
+            .
+          </p>
         </footer>
       )}
     </>
