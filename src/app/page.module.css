@@ -245,6 +245,23 @@
   border-radius: 2rem;
 }
 
+.clearRecentButton {
+  align-self: flex-start;
+  min-height: 2.75rem;
+  padding: 0.35rem 0;
+  border: 0;
+  background: transparent;
+  color: #e0d0bd;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.clearRecentButton:hover {
+  color: #fff2df;
+}
+
 .clearCityButton {
   align-self: flex-start;
 }

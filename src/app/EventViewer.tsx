@@ -394,6 +394,17 @@ export default function EventViewer({ records: serverRecords }: Props) {
     setManualShareText("");
   }
 
+  function clearRecentCities() {
+    try {
+      localStorage.removeItem(RECENT_CITIES_KEY);
+      setRecentCityIds([]);
+      setCityStorageError("");
+    } catch (error) {
+      console.error("Failed to clear recent cities", error);
+      setCityStorageError("לא ניתן לנקות את רשימת הערים האחרונות מהמכשיר. נסו שוב.");
+    }
+  }
+
   function navigate(newIndex: number) {
     if (!dataLoaded || !records[newIndex]) return;
     setShareMessage("");
@@ -633,19 +644,28 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
                 <p className={styles.cityHelp}>לא נמצאו יישובים תואמים.</p>
               )}
               {recentCities.length > 0 && (
-                <div className={styles.recentCities}>
-                  <span className={styles.cityPickerLabel}>נבחרו לאחרונה:</span>
-                  {recentCities.map((city) => (
-                    <button
-                      type="button"
-                      key={city.geonameId}
-                      className={styles.recentCityButton}
-                      onClick={() => chooseCity(city)}
-                    >
-                      {city.displayName}
-                    </button>
-                  ))}
-                </div>
+                <>
+                  <div className={styles.recentCities}>
+                    <span className={styles.cityPickerLabel}>נבחרו לאחרונה:</span>
+                    {recentCities.map((city) => (
+                      <button
+                        type="button"
+                        key={city.geonameId}
+                        className={styles.recentCityButton}
+                        onClick={() => chooseCity(city)}
+                      >
+                        {city.displayName}
+                      </button>
+                    ))}
+                  </div>
+                  <button
+                    type="button"
+                    className={styles.clearRecentButton}
+                    onClick={clearRecentCities}
+                  >
+                    נקה ערים אחרונות
+                  </button>
+                </>
               )}
               {cityStorageError && (
                 <p className={styles.cityError} role="status">
