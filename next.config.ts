@@ -4,6 +4,7 @@ import { withSerwist } from "@serwist/turbopack";
 const nextConfig: NextConfig = {
   turbopack: {},
   cacheComponents: true,
+  partialPrefetching: true,
   async headers() {
     return [
       {
