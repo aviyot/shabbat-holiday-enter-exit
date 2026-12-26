@@ -1,11 +1,19 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import styles from "./page.module.css";
 import { toEventSlug, findBySlug } from "@/lib/eventSlug";
 import israeliCities from "@/lib/israeliCities.json";
-import type { IsraeliCity, IsraeliCityTimes, ShabatEnteExit } from "@/lib/types";
+import type { IsraeliCity, IsraeliCityTimes, ShabatRecord } from "@/lib/types";
+import {
+  extractIsoDate,
+  findUpcomingEventIndex,
+  formatDisplayDate,
+  getDayName,
+  isDatasetExhausted,
+  isShabatRecord,
+} from "@/lib/shabatDate";
 import { formatHM } from "@/lib/hm";
 import { toHebWeek } from "@/lib/hebWeek";
 import { APP_UPDATING_EVENT, UPDATE_CITIES_KEY } from "./ServiceWorkerRegistration";
@@ -14,52 +22,13 @@ const LS_KEY = "shabatHolidyTime";
 const LS_KEY_DATE = "shabatHolidyTime_lastUpdate";
 const RECENT_CITIES_KEY = "shabatRecentCities";
 const REMEMBERED_CITY_KEY = "shabatRememberedCity";
+const MAX_CITY_CACHE_ENTRIES = 200;
 const BUILT_IN_CITY_IDS = new Set([281184, 293397, 295530, 294801]);
 const cityById = new Map<number, IsraeliCity>(
   israeliCities.map((city) => [city.geonameId, city]),
 );
-const selectableCities = israeliCities
+const selectableCities = [...israeliCities]
   .sort((a, b) => a.displayName.localeCompare(b.displayName, "he"));
-
-function isShabatRecord(value: unknown): value is ShabatEnteExit {
-  if (typeof value !== "object" || value === null) return false;
-  return (
-    "heb_date" in value && typeof value.heb_date === "string" &&
-    "date" in value && typeof value.date === "string" &&
-    Number.isFinite(new Date(value.date).getTime()) &&
-    "parasha" in value && typeof value.parasha === "string" &&
-    "type" in value && typeof value.type === "string" &&
-    "Jerusalem_in" in value && typeof value.Jerusalem_in === "string" &&
-    "Jerusalem_out" in value && typeof value.Jerusalem_out === "string" &&
-    "TelAviv_in" in value && typeof value.TelAviv_in === "string" &&
-    "TelAviv_out" in value && typeof value.TelAviv_out === "string" &&
-    "BeerSheva_in" in value && typeof value.BeerSheva_in === "string" &&
-    "BeerSheva_out" in value && typeof value.BeerSheva_out === "string" &&
-    "Hayfa_in" in value && typeof value.Hayfa_in === "string" &&
-    "Hayfa_out" in value && typeof value.Hayfa_out === "string"
-  );
-}
-
-function formatDate(dateStr: string): string {
-  const d = new Date(dateStr);
-  const dd = String(d.getDate()).padStart(2, "0");
-  const mm = String(d.getMonth() + 1).padStart(2, "0");
-  const yyyy = d.getFullYear();
-  return `${dd}.${mm}.${yyyy}`;
-}
-
-function getDayName(dateStr: string): string {
-  const days = [
-    "Sunday",
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-  ];
-  return days[new Date(dateStr).getDay()];
-}
 
 function normalizeCitySearch(value: string): string {
   return value
@@ -79,18 +48,37 @@ function isIsraeliCityTimes(value: unknown): value is IsraeliCityTimes {
   );
 }
 
+function buildEventUrl(record: ShabatRecord): string {
+  const params = new URLSearchParams({ event: toEventSlug(record) });
+  return `/?${params.toString()}`;
+}
+
+function cacheCityTimes(
+  cache: Map<string, IsraeliCityTimes>,
+  key: string,
+  times: IsraeliCityTimes,
+) {
+  if (cache.has(key)) {
+    cache.delete(key);
+  } else if (cache.size >= MAX_CITY_CACHE_ENTRIES) {
+    const oldestKey = cache.keys().next().value;
+    if (oldestKey !== undefined) cache.delete(oldestKey);
+  }
+  cache.set(key, times);
+}
+
 type CityTimesResult =
   | { date: string; times: IsraeliCityTimes }
   | { date: string; error: true };
 
 interface Props {
-  records: ShabatEnteExit[];
+  records: ShabatRecord[];
 }
 
 export default function EventViewer({ records: serverRecords }: Props) {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const [records, setRecords] = useState<ShabatEnteExit[]>(serverRecords);
+  const [records, setRecords] = useState<ShabatRecord[]>(serverRecords);
   const [futureEventIndex, setFutureEventIndex] = useState(0);
   const [eventIndex, setEventIndex] = useState(0);
   const [dataLoaded, setDataLoaded] = useState(false);
@@ -99,19 +87,21 @@ export default function EventViewer({ records: serverRecords }: Props) {
   const [storageNotice, setStorageNotice] = useState("");
   const [cityStorageError, setCityStorageError] = useState("");
   const [citySearch, setCitySearch] = useState("");
+  const [activeResultIndex, setActiveResultIndex] = useState(-1);
   const [selectedCityIds, setSelectedCityIds] = useState<number[]>([]);
   const [rememberCityError, setRememberCityError] = useState("");
   const [recentCityIds, setRecentCityIds] = useState<number[]>([]);
   const [cityTimesById, setCityTimesById] = useState<Record<number, CityTimesResult>>({});
   const [cityRetry, setCityRetry] = useState(0);
-  const cityTimesCache = useRef<{ date: string; times: Map<number, IsraeliCityTimes> }>({
-    date: "",
-    times: new Map(),
-  });
+  const cityTimesCache = useRef<Map<string, IsraeliCityTimes>>(new Map());
+  const initializedRef = useRef(false);
   const [shareMessage, setShareMessage] = useState("");
   const [manualShareText, setManualShareText] = useState("");
 
   useEffect(() => {
+    if (initializedRef.current) return;
+    initializedRef.current = true;
+
     let updateCityIds: number[] | undefined;
     try {
       const savedForUpdate = sessionStorage.getItem(UPDATE_CITIES_KEY);
@@ -186,14 +176,6 @@ export default function EventViewer({ records: serverRecords }: Props) {
       setCityStorageError("לא ניתן לטעון את רשימת הערים האחרונות מהמכשיר.");
     }
 
-    const computeFutureIndex = (recs: ShabatEnteExit[]) =>
-      Math.max(
-        0,
-        recs.findIndex(
-          (r) => new Date(r.date).getTime() > Date.now() - 86400000,
-        ),
-      );
-
     if (serverRecords.length > 0) {
       try {
         localStorage.setItem(LS_KEY, JSON.stringify(serverRecords));
@@ -203,7 +185,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
         setStorageNotice("המידע מוצג, אך לא ניתן לשמור עותק במכשיר לשימוש ללא רשת.");
       }
 
-      const fi = computeFutureIndex(serverRecords);
+      const fi = findUpcomingEventIndex(serverRecords);
       const event = searchParams.get("event");
       const slugIndex = event ? findBySlug(serverRecords, event) : -1;
       const initial = slugIndex >= 0 ? slugIndex : fi;
@@ -222,14 +204,14 @@ export default function EventViewer({ records: serverRecords }: Props) {
         ) {
           throw new Error("Invalid locally saved Shabbat data");
         }
-        const fi = computeFutureIndex(parsed);
+        const fi = findUpcomingEventIndex(parsed);
         const event = searchParams.get("event");
         const slugIndex = event ? findBySlug(parsed, event) : -1;
         const initial = slugIndex >= 0 ? slugIndex : fi;
         setRecords(parsed);
         setFutureEventIndex(fi);
         setEventIndex(initial);
-        router.replace(`/?event=${toEventSlug(parsed[initial])}`, { scroll: false });
+        router.replace(buildEventUrl(parsed[initial]), { scroll: false });
         setFromLocal(true);
       } catch (error) {
         console.error("Failed to load locally saved Shabbat data", error);
@@ -237,8 +219,17 @@ export default function EventViewer({ records: serverRecords }: Props) {
       }
     }
     setDataLoaded(true);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [router, searchParams, serverRecords]);
+
+  useEffect(() => {
+    if (!dataLoaded || records.length === 0) return;
+    const eventParam = searchParams.get("event");
+    if (!eventParam) return;
+    const slugIndex = findBySlug(records, eventParam);
+    if (slugIndex >= 0 && slugIndex !== eventIndex) {
+      setEventIndex(slugIndex);
+    }
+  }, [dataLoaded, records, searchParams, eventIndex]);
 
   useEffect(() => {
     function saveCitiesForUpdate() {
@@ -255,7 +246,8 @@ export default function EventViewer({ records: serverRecords }: Props) {
 
   const eventPosition = eventIndex - futureEventIndex;
   const currentEvent = records[eventIndex];
-  const eventDate = currentEvent?.date.slice(0, 10);
+  const eventDate = currentEvent ? extractIsoDate(currentEvent.date) : "";
+  const datasetExhausted = dataLoaded && isDatasetExhausted(records);
   const selectedCities = selectedCityIds
     .map((id) => cityById.get(id))
     .filter((city): city is IsraeliCity => city !== undefined);
@@ -286,14 +278,11 @@ export default function EventViewer({ records: serverRecords }: Props) {
 
     const date = eventDate;
     const controller = new AbortController();
-    if (cityTimesCache.current.date !== date) {
-      cityTimesCache.current = { date, times: new Map() };
-    }
-    const cache = cityTimesCache.current.times;
+    const cache = cityTimesCache.current;
     const cachedResults: Record<number, CityTimesResult> = {};
     const pending: number[] = [];
     for (const id of selectedCityIds) {
-      const times = cache.get(id);
+      const times = cache.get(`${date}:${id}`);
       if (times) {
         cachedResults[id] = { date, times };
       } else {
@@ -329,7 +318,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
             throw new Error("The city times response is invalid");
           }
           if (controller.signal.aborted) return;
-          cache.set(cityId, result);
+          cacheCityTimes(cache, `${date}:${cityId}`, result);
           setCityTimesById((previous) => ({
             ...previous,
             [cityId]: { date, times: result },
@@ -372,6 +361,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
       saveRememberedCities(updatedSelected);
     }
     setCitySearch("");
+    setActiveResultIndex(-1);
     const updatedIds = [
       city.geonameId,
       ...recentCityIds.filter((id) => id !== city.geonameId),
@@ -383,6 +373,31 @@ export default function EventViewer({ records: serverRecords }: Props) {
     } catch (error) {
       console.error("Failed to save recent cities", error);
       setCityStorageError("העיר נבחרה, אך לא ניתן לשמור את הבחירות האחרונות במכשיר.");
+    }
+  }
+
+  function handleCitySearchKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.key === "Escape") {
+      if (citySearch) {
+        event.preventDefault();
+        setCitySearch("");
+        setActiveResultIndex(-1);
+      }
+      return;
+    }
+    if (cityResults.length === 0) return;
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      setActiveResultIndex((prev) => (prev + 1) % cityResults.length);
+    } else if (event.key === "ArrowUp") {
+      event.preventDefault();
+      setActiveResultIndex((prev) =>
+        prev <= 0 ? cityResults.length - 1 : prev - 1,
+      );
+    } else if (event.key === "Enter") {
+      event.preventDefault();
+      const target = cityResults[activeResultIndex >= 0 ? activeResultIndex : 0];
+      if (target) chooseCity(target);
     }
   }
 
@@ -410,7 +425,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
     setShareMessage("");
     setManualShareText("");
     setEventIndex(newIndex);
-    router.replace(`/?event=${toEventSlug(records[newIndex])}`, {
+    router.replace(buildEventUrl(records[newIndex]), {
       scroll: false,
     });
   }
@@ -431,9 +446,11 @@ export default function EventViewer({ records: serverRecords }: Props) {
     setManualShareText("");
     const eventName = currentEvent.type === "שבת"
       ? `שבת — פרשת ${currentEvent.parasha}`
-      : `${currentEvent.type} — ${currentEvent.parasha}`;
+      : currentEvent.parasha.startsWith(currentEvent.type)
+        ? currentEvent.parasha
+        : `${currentEvent.type} — ${currentEvent.parasha}`;
     const message = `🕯️ זמני ${eventName}
-${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
+${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
 
 זמני הערים הבאות: המשרד לשירותי הדת
 
@@ -492,37 +509,70 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
     currentEvent &&
     currentEvent.type !== "שבת" &&
     currentEvent.type !== "שבת חג";
+  const activeOptionId =
+    activeResultIndex >= 0 && cityResults[activeResultIndex]
+      ? `city-option-${cityResults[activeResultIndex].geonameId}`
+      : undefined;
 
   return (
-    <>
+    <div className={styles.page}>
       <header className={styles.header}>
         <h1>כניסת ויציאת שבת וחג</h1>
       </header>
 
-      <nav className={styles.nav}>
-        <button onClick={goBack} disabled={!dataLoaded || !currentEvent}>
+      <nav className={styles.nav} aria-label="ניווט בין מועדים">
+        <button
+          type="button"
+          onClick={goBack}
+          disabled={!dataLoaded || !currentEvent || eventIndex <= 0}
+        >
           <span>הקודם</span>
           {eventPosition < 0 && (
-            <span className={styles.badge}>{eventPosition}</span>
+            <span
+              className={styles.badge}
+              dir="ltr"
+              aria-label={`${Math.abs(eventPosition)} מועדים אחורה`}
+            >
+              {eventPosition}
+            </span>
           )}
         </button>
-        <button onClick={goNear} disabled={!dataLoaded || !currentEvent}>
+        <button
+          type="button"
+          onClick={goNear}
+          disabled={!dataLoaded || !currentEvent || eventIndex === futureEventIndex}
+        >
           <span>מועד הקרוב</span>
         </button>
-        <button onClick={goNext} disabled={!dataLoaded || !currentEvent}>
+        <button
+          type="button"
+          onClick={goNext}
+          disabled={!dataLoaded || !currentEvent || eventIndex >= records.length - 1}
+        >
           <span>הבא</span>
           {eventPosition > 0 && (
-            <span className={styles.badge}>{eventPosition}</span>
+            <span
+              className={styles.badge}
+              dir="ltr"
+              aria-label={`${eventPosition} מועדים קדימה`}
+            >
+              +{eventPosition}
+            </span>
           )}
         </button>
       </nav>
 
       <main className={styles.main}>
         {storageNotice && <p className={styles.notice} role="status">{storageNotice}</p>}
+        {datasetExhausted && (
+          <p className={styles.notice} role="status">
+            מאגר משרד הדתות אינו כולל עדיין תאריכים עתידיים. מוצג המועד האחרון הזמין.
+          </p>
+        )}
         {loadError ? (
           <div className={styles.notice}>
             <p role="alert">{loadError}</p>
-            <button onClick={() => window.location.reload()}>נסה שוב</button>
+            <button type="button" onClick={() => window.location.reload()}>נסה שוב</button>
           </div>
         ) : dataLoaded && currentEvent ? (
           <section>
@@ -535,15 +585,15 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
             >
               <div className={`${styles.dataCaptionItem} ${styles.dates}`}>
                 <div>{currentEvent.heb_date}</div>
-                <div>{formatDate(currentEvent.date)}</div>
+                <div>{formatDisplayDate(currentEvent.date)}</div>
               </div>
               <div className={styles.dataCaptionItem}>
                 {currentEvent.type === "שבת" && (
-                  <span>{currentEvent.type + "  פרשת "}</span>
+                  <span>{currentEvent.type} פרשת </span>
                 )}
                 <span>{currentEvent.parasha} </span>
                 {isHoliday && (
-                  <span style={{ fontWeight: "bold" }}>
+                  <span className={styles.holidayDay}>
                     ({toHebWeek(getDayName(currentEvent.date))})
                   </span>
                 )}
@@ -614,30 +664,50 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
                 id="city-search"
                 className={styles.citySearchInput}
                 type="search"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded={cityResults.length > 0}
+                aria-controls="city-results-list"
+                aria-activedescendant={activeOptionId}
                 autoComplete="off"
                 placeholder="חפש יישוב בישראל"
                 aria-label="חפש יישוב בישראל"
                 value={citySearch}
-                onChange={(event) => setCitySearch(event.target.value)}
+                onChange={(event) => {
+                  setCitySearch(event.target.value);
+                  setActiveResultIndex(-1);
+                }}
+                onKeyDown={handleCitySearchKeyDown}
               />
               {cityResults.length > 0 && (
-                <ul className={styles.cityResults}>
-                  {cityResults.map((city) => (
-                    <li key={city.geonameId}>
-                      <button
-                        type="button"
-                        className={styles.cityResultButton}
-                        onClick={() => chooseCity(city)}
-                      >
-                        {city.displayName}
-                        {selectedCityIds.includes(city.geonameId) ? (
-                          <span className={styles.cityAlreadyShown}>כבר נוסף</span>
-                        ) : BUILT_IN_CITY_IDS.has(city.geonameId) && (
-                          <span className={styles.cityAlreadyShown}>קיימת בטבלה ממקור אחר</span>
-                        )}
-                      </button>
-                    </li>
-                  ))}
+                <ul
+                  id="city-results-list"
+                  role="listbox"
+                  aria-label="תוצאות חיפוש יישובים"
+                  className={styles.cityResults}
+                >
+                  {cityResults.map((city, index) => {
+                    const isActive = index === activeResultIndex;
+                    return (
+                      <li key={city.geonameId} role="presentation">
+                        <button
+                          id={`city-option-${city.geonameId}`}
+                          type="button"
+                          role="option"
+                          aria-selected={isActive}
+                          className={`${styles.cityResultButton} ${isActive ? styles.cityResultButtonActive : ""}`}
+                          onClick={() => chooseCity(city)}
+                        >
+                          {city.displayName}
+                          {selectedCityIds.includes(city.geonameId) ? (
+                            <span className={styles.cityAlreadyShown}>כבר נוסף</span>
+                          ) : BUILT_IN_CITY_IDS.has(city.geonameId) && (
+                            <span className={styles.cityAlreadyShown}>קיימת בטבלה ממקור אחר</span>
+                          )}
+                        </button>
+                      </li>
+                    );
+                  })}
                 </ul>
               )}
               {normalizedCitySearch && cityResults.length === 0 && (
@@ -687,7 +757,7 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
       </main>
 
       <div className={styles.shareArea}>
-        <button className={styles.shareBtn} onClick={share} disabled={!dataLoaded || !currentEvent}>
+        <button type="button" className={styles.shareBtn} onClick={share} disabled={!dataLoaded || !currentEvent}>
           שתף
         </button>
         <p className={styles.shareMessage} role="status">{shareMessage}</p>
@@ -731,6 +801,6 @@ ${currentEvent.heb_date} · ${formatDate(currentEvent.date)}
           </p>
         </footer>
       )}
-    </>
+    </div>
   );
 }

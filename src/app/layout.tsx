@@ -84,15 +84,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="he" dir="rtl" className={notoSansHebrew.variable}>
-      <body
-        style={{
-          display: "grid",
-          gridTemplateRows: "auto auto 1fr auto auto",
-          minHeight: "100dvh",
-          rowGap: "8px",
-          textAlign: "right",
-        }}
-      >
+      <body>
         {children}
         <ServiceWorkerRegistration />
         <Analytics />

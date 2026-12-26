@@ -1,3 +1,11 @@
+.page {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  min-height: 100dvh;
+  row-gap: 8px;
+  text-align: right;
+}
+
 .header,
 .nav,
 .main,
@@ -62,6 +70,7 @@
 
 .nav button:hover:not(:disabled),
 .cityResultButton:hover,
+.cityResultButtonActive,
 .recentCityButton:hover,
 .clearCityButton:hover,
 .removeCityButton:hover {
@@ -107,6 +116,10 @@
   margin-bottom: 0.35rem;
   font-size: 0.95rem;
   font-weight: 400;
+}
+
+.holidayDay {
+  font-weight: 700;
 }
 
 .data {
@@ -367,7 +380,15 @@
 }
 
 @media (max-width: 360px) {
-  .header,
+  .page {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  min-height: 100dvh;
+  row-gap: 8px;
+  text-align: right;
+}
+
+.header,
   .nav,
   .main,
   .shareArea,
