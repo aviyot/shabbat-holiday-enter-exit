@@ -1,4 +1,4 @@
-export interface ShabatEnteExit {
+export interface ShabatRecord {
   heb_date: string;
   date: string;
   parasha: string;
@@ -12,6 +12,9 @@ export interface ShabatEnteExit {
   Hayfa_in: string;
   Hayfa_out: string;
 }
+
+/** @deprecated Use ShabatRecord instead. */
+export type ShabatEnteExit = ShabatRecord;
 
 export interface IsraeliCity {
   geonameId: number;
