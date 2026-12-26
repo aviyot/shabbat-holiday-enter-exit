@@ -1,7 +1,15 @@
 import type { Metadata, Viewport } from "next";
+import { Noto_Sans_Hebrew } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import ServiceWorkerRegistration from "./ServiceWorkerRegistration";
+
+const notoSansHebrew = Noto_Sans_Hebrew({
+  subsets: ["hebrew", "latin"],
+  weight: ["400", "600", "700"],
+  display: "swap",
+  variable: "--font-noto-hebrew",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sh-time.vercel.app"),
@@ -50,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "כניסת ויציאת שבת וחג",
     description:
-      "זמני כניסה ויציאת שבתות וחגים לערים ירושלים, תל אביב, באר שבע וחיפה",
+      "זמני כניסה ויציאת שבתות וחגים בערים ויישובים בישראל",
     images: [
       {
         url: "/cover.jpg",
@@ -75,7 +83,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="he" dir="rtl">
+    <html lang="he" dir="rtl" className={notoSansHebrew.variable}>
       <body
         style={{
           display: "grid",

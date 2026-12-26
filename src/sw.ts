@@ -2,6 +2,7 @@
 
 import { defaultCache } from "@serwist/turbopack/worker";
 import {
+  CacheFirst,
   ExpirationPlugin,
   NetworkFirst,
   Serwist,
@@ -18,6 +19,8 @@ declare global {
 declare const self: ServiceWorkerGlobalScope;
 
 const pagesCache = "shabat-pages";
+const cityTimesCache = "shabat-city-times";
+const THIRTY_DAYS_SECONDS = 30 * 24 * 60 * 60;
 
 const serwist = new Serwist({
   precacheEntries: self.__SW_MANIFEST,
@@ -30,7 +33,28 @@ const serwist = new Serwist({
       handler: new NetworkFirst({
         cacheName: pagesCache,
         networkTimeoutSeconds: 10,
-        plugins: [new ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 })],
+        matchOptions: { ignoreSearch: true },
+        plugins: [
+          new ExpirationPlugin({
+            maxEntries: 32,
+            maxAgeSeconds: THIRTY_DAYS_SECONDS,
+            maxAgeFrom: "last-used",
+          }),
+        ],
+      }),
+    },
+    {
+      matcher: ({ sameOrigin, url: { pathname } }) =>
+        sameOrigin && pathname === "/api/shabat/city",
+      handler: new CacheFirst({
+        cacheName: cityTimesCache,
+        plugins: [
+          new ExpirationPlugin({
+            maxEntries: 128,
+            maxAgeSeconds: THIRTY_DAYS_SECONDS,
+            maxAgeFrom: "last-used",
+          }),
+        ],
       }),
     },
     ...defaultCache,

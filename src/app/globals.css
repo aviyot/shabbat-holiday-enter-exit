@@ -22,7 +22,7 @@ body {
   background-size: cover;
   background-attachment: fixed;
   color: #f8f2e8;
-  font-family: "Noto Sans Hebrew", "Segoe UI", Arial, sans-serif;
+  font-family: var(--font-noto-hebrew), "Noto Sans Hebrew", "Segoe UI", Arial, sans-serif;
   line-height: 1.5;
 }
 

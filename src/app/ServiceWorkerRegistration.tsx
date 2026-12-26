@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import styles from "./ServiceWorkerRegistration.module.css";
 
 const UPDATE_INTERVAL_MS = 30 * 60 * 1000;
 
@@ -8,6 +9,8 @@ export const APP_UPDATING_EVENT = "shabat:app-updating";
 export const UPDATE_CITIES_KEY = "shabatCitiesBeforeUpdate";
 
 export default function ServiceWorkerRegistration() {
+  const [updateReady, setUpdateReady] = useState(false);
+
   useEffect(() => {
     if (
       process.env.NODE_ENV !== "production" ||
@@ -20,22 +23,12 @@ export default function ServiceWorkerRegistration() {
     let disposed = false;
     let registration: ServiceWorkerRegistration | undefined;
     let controller = navigator.serviceWorker.controller;
-    let reloadPending = false;
     let lastCheck = 0;
-
-    function reloadIfVisible() {
-      if (reloadPending && document.visibilityState === "visible") {
-        reloadPending = false;
-        window.dispatchEvent(new Event(APP_UPDATING_EVENT));
-        window.location.reload();
-      }
-    }
 
     function onControllerChange() {
       const nextController = navigator.serviceWorker.controller;
       if (controller && nextController && controller !== nextController) {
-        reloadPending = true;
-        reloadIfVisible();
+        setUpdateReady(true);
       }
       controller = nextController;
     }
@@ -55,15 +48,10 @@ export default function ServiceWorkerRegistration() {
       });
     }
 
-    function onVisible() {
-      reloadIfVisible();
-      checkForUpdate();
-    }
-
     navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
-    document.addEventListener("visibilitychange", onVisible);
-    window.addEventListener("focus", onVisible);
-    window.addEventListener("online", onVisible);
+    document.addEventListener("visibilitychange", checkForUpdate);
+    window.addEventListener("focus", checkForUpdate);
+    window.addEventListener("online", checkForUpdate);
 
     navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" })
       .then((result) => {
@@ -80,11 +68,34 @@ export default function ServiceWorkerRegistration() {
       disposed = true;
       window.clearInterval(interval);
       navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
-      document.removeEventListener("visibilitychange", onVisible);
-      window.removeEventListener("focus", onVisible);
-      window.removeEventListener("online", onVisible);
+      document.removeEventListener("visibilitychange", checkForUpdate);
+      window.removeEventListener("focus", checkForUpdate);
+      window.removeEventListener("online", checkForUpdate);
     };
   }, []);
 
-  return null;
+  if (!updateReady) return null;
+
+  function applyUpdate() {
+    window.dispatchEvent(new Event(APP_UPDATING_EVENT));
+    window.location.reload();
+  }
+
+  return (
+    <div className={styles.banner} role="status" aria-live="polite">
+      <p className={styles.message}>גרסה חדשה של האפליקציה זמינה.</p>
+      <div className={styles.actions}>
+        <button type="button" className={styles.reloadButton} onClick={applyUpdate}>
+          רענן עכשיו
+        </button>
+        <button
+          type="button"
+          className={styles.dismissButton}
+          onClick={() => setUpdateReady(false)}
+        >
+          מאוחר יותר
+        </button>
+      </div>
+    </div>
+  );
 }
