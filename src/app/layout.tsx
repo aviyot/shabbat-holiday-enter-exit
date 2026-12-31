@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Noto_Sans_Hebrew } from "next/font/google";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/next";
+import { CustomAnalytics } from "./custom-analytics";
 import ServiceWorkerRegistration from "./ServiceWorkerRegistration";
 
 const notoSansHebrew = Noto_Sans_Hebrew({
@@ -87,7 +87,7 @@ export default function RootLayout({
       <body>
         {children}
         <ServiceWorkerRegistration />
-        {process.env.NODE_ENV === "production" && <Analytics />}
+        <CustomAnalytics />
       </body>
     </html>
   );
