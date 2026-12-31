@@ -87,7 +87,7 @@ export default function RootLayout({
       <body>
         {children}
         <ServiceWorkerRegistration />
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   );
