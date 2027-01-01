@@ -86,6 +86,14 @@ describe("shabatDate helpers", () => {
 
   it("validates ShabatRecord shape at runtime", () => {
     assert.equal(isShabatRecord(makeRecord()), true);
+    assert.equal(isShabatRecord(makeRecord({ source: undefined })), true);
+    assert.equal(isShabatRecord(makeRecord({ source: "gov" })), true);
+    assert.equal(isShabatRecord(makeRecord({ source: "hebcal" })), true);
+    assert.equal(
+      isShabatRecord({ ...makeRecord(), source: "unknown" }),
+      false,
+    );
+    assert.equal(isShabatRecord({ ...makeRecord(), source: 42 }), false);
     assert.equal(isShabatRecord(makeRecord({ date: "2026-02-30 00:00:00" })), false);
     assert.equal(isShabatRecord(null), false);
     assert.equal(isShabatRecord({ ...makeRecord(), Hayfa_out: 123 }), false);

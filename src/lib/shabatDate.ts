@@ -84,6 +84,12 @@ export function isShabatRecord(value: unknown): value is ShabatRecord {
     "BeerSheva_in" in value && typeof value.BeerSheva_in === "string" &&
     "BeerSheva_out" in value && typeof value.BeerSheva_out === "string" &&
     "Hayfa_in" in value && typeof value.Hayfa_in === "string" &&
-    "Hayfa_out" in value && typeof value.Hayfa_out === "string"
+    "Hayfa_out" in value && typeof value.Hayfa_out === "string" &&
+    (
+      !("source" in value) ||
+      value.source === undefined ||
+      value.source === "gov" ||
+      value.source === "hebcal"
+    )
   );
 }

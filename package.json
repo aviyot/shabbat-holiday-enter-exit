@@ -10,6 +10,7 @@
     "test": "node --test src/lib/__tests__/*.test.ts"
   },
   "dependencies": {
+    "@hebcal/core": "^7.0.1",
     "@vercel/analytics": "^2.0.1",
     "next": "16.5.0",
     "react": "19.2.4",

@@ -246,6 +246,7 @@ export default function EventViewer({ records: serverRecords }: Props) {
 
   const eventPosition = eventIndex - futureEventIndex;
   const currentEvent = records[eventIndex];
+  const isHebcalFallback = currentEvent?.source === "hebcal";
   const eventDate = currentEvent ? extractIsoDate(currentEvent.date) : "";
   const datasetExhausted = dataLoaded && isDatasetExhausted(records);
   const selectedCities = selectedCityIds
@@ -449,10 +450,13 @@ export default function EventViewer({ records: serverRecords }: Props) {
       : currentEvent.parasha.startsWith(currentEvent.type)
         ? currentEvent.parasha
         : `${currentEvent.type} — ${currentEvent.parasha}`;
+    const sourceLabel = isHebcalFallback
+      ? "Hebcal (גיבוי — טרם פורסמו זמני המשרד לשירותי הדת)"
+      : "המשרד לשירותי הדת";
     const message = `🕯️ זמני ${eventName}
 ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
 
-זמני הערים הבאות: המשרד לשירותי הדת
+זמני הערים הבאות: ${sourceLabel}
 
 📍 ירושלים
 כניסה: ${formatHM(currentEvent.Jerusalem_in)} · יציאה: ${formatHM(currentEvent.Jerusalem_out)}
@@ -569,6 +573,13 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
             מאגר משרד הדתות אינו כולל עדיין תאריכים עתידיים. מוצג המועד האחרון הזמין.
           </p>
         )}
+        {!datasetExhausted && isHebcalFallback && (
+          <p className={styles.notice} role="status">
+            טרם פורסמו זמני המשרד לשירותי הדת לתאריך זה. זמני ארבע הערים הקבועות
+            מחושבים כגיבוי באמצעות <span dir="ltr">Hebcal</span> ועשויים להיות בהפרש של
+            דקה–שתיים מהלוח הרשמי.
+          </p>
+        )}
         {loadError ? (
           <div className={styles.notice}>
             <p role="alert">{loadError}</p>
@@ -608,7 +619,11 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
                 <tbody>
                   <tr>
                     <th scope="rowgroup" colSpan={3} className={styles.cityGroupHeader}>
-                      ערים קבועות · המשרד לשירותי הדת
+                      {isHebcalFallback ? (
+                        <>ערים קבועות · <span dir="ltr">Hebcal</span> (גיבוי)</>
+                      ) : (
+                        "ערים קבועות · המשרד לשירותי הדת"
+                      )}
                     </th>
                   </tr>
                   <tr><th scope="row">ירושלים</th><td>{formatHM(currentEvent.Jerusalem_in)}</td><td>{formatHM(currentEvent.Jerusalem_out)}</td></tr>
@@ -702,7 +717,9 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
                           {selectedCityIds.includes(city.geonameId) ? (
                             <span className={styles.cityAlreadyShown}>כבר נוסף</span>
                           ) : BUILT_IN_CITY_IDS.has(city.geonameId) && (
-                            <span className={styles.cityAlreadyShown}>קיימת בטבלה ממקור אחר</span>
+                            <span className={styles.cityAlreadyShown}>
+                              {isHebcalFallback ? "קיימת בטבלה" : "קיימת בטבלה ממקור אחר"}
+                            </span>
                           )}
                         </button>
                       </li>
@@ -775,20 +792,52 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
 
       {dataLoaded && currentEvent && (
         <footer className={styles.footer}>
-          <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
-            זמני ארבע הערים הקבועות נלקחו מ{" "}
-          </span>
-          <a
-            className={styles.hLink}
-            href="https://data.gov.il/he/datasets/religion-office/my_dataset"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            המשרד לשירותי הדת
-          </a>
+          {isHebcalFallback ? (
+            <>
+              <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
+                זמני ארבע הערים הקבועות למועד זה מחושבים כגיבוי על ידי{" "}
+              </span>
+              <a
+                className={styles.hLink}
+                href="https://www.hebcal.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Hebcal
+              </a>
+              <span> (המקור הרשמי:{" "}</span>
+              <a
+                className={styles.hLink}
+                href="https://data.gov.il/he/datasets/religion-office/my_dataset"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                המשרד לשירותי הדת
+              </a>
+              <span>)</span>
+            </>
+          ) : (
+            <>
+              <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
+                זמני ארבע הערים הקבועות נלקחו מ{" "}
+              </span>
+              <a
+                className={styles.hLink}
+                href="https://data.gov.il/he/datasets/religion-office/my_dataset"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                המשרד לשירותי הדת
+              </a>
+            </>
+          )}
           {fromLocal && <span> (עותק שמור במכשיר; לא ניתן לטעון מידע מהשרת)</span>}
           <p className={styles.cityHelp}>
-            ארבע הערים הקבועות הן ממשרד הדתות. היישובים שנבחרו מתווספים
+            ארבע הערים הקבועות הן ממשרד הדתות (ועם גיבוי אוטומטי מ־
+            <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">
+              Hebcal
+            </a>{" "}
+            כאשר תאריכים רשמיים טרם פורסמו). היישובים שנבחרו מתווספים
             לשורות נפרדות, וזמניהם מחושבים על ידי{" "}
             <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">
               Hebcal

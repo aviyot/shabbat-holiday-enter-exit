@@ -1,3 +1,5 @@
+export type ShabatRecordSource = "gov" | "hebcal";
+
 export interface ShabatRecord {
   heb_date: string;
   date: string;
@@ -11,6 +13,7 @@ export interface ShabatRecord {
   BeerSheva_out: string;
   Hayfa_in: string;
   Hayfa_out: string;
+  source?: ShabatRecordSource;
 }
 
 /** @deprecated Use ShabatRecord instead. */
