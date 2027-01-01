@@ -573,13 +573,6 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
             מאגר משרד הדתות אינו כולל עדיין תאריכים עתידיים. מוצג המועד האחרון הזמין.
           </p>
         )}
-        {!datasetExhausted && isHebcalFallback && (
-          <p className={styles.notice} role="status">
-            טרם פורסמו זמני המשרד לשירותי הדת לתאריך זה. זמני ארבע הערים הקבועות
-            מחושבים כגיבוי באמצעות <span dir="ltr">Hebcal</span> ועשויים להיות בהפרש של
-            דקה–שתיים מהלוח הרשמי.
-          </p>
-        )}
         {loadError ? (
           <div className={styles.notice}>
             <p role="alert">{loadError}</p>
@@ -792,10 +785,21 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
 
       {dataLoaded && currentEvent && (
         <footer className={styles.footer}>
-          {isHebcalFallback ? (
-            <>
+          {!datasetExhausted && isHebcalFallback ? (
+            <p className={styles.notice} role="status">
               <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
-                זמני ארבע הערים הקבועות למועד זה מחושבים כגיבוי על ידי{" "}
+                טרם פורסמו זמני{" "}
+              </span>
+              <a
+                className={styles.hLink}
+                href="https://data.gov.il/he/datasets/religion-office/my_dataset"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                המשרד לשירותי הדת
+              </a>
+              <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
+                {" "}לתאריך זה. זמני ארבע הערים הקבועות מחושבים כגיבוי באמצעות{" "}
               </span>
               <a
                 className={styles.hLink}
@@ -805,17 +809,11 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
               >
                 Hebcal
               </a>
-              <span> (המקור הרשמי:{" "}</span>
-              <a
-                className={styles.hLink}
-                href="https://data.gov.il/he/datasets/religion-office/my_dataset"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                המשרד לשירותי הדת
-              </a>
-              <span>)</span>
-            </>
+              <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
+                {" "}ועשויים להיות בהפרש של דקה–שתיים מהלוח הרשמי.
+              </span>
+              {fromLocal && <span> (עותק שמור במכשיר; לא ניתן לטעון מידע מהשרת)</span>}
+            </p>
           ) : (
             <>
               <span className={fromLocal ? styles.sourceLocal : styles.sourceFresh}>
@@ -829,9 +827,9 @@ ${currentEvent.heb_date} · ${formatDisplayDate(currentEvent.date)}
               >
                 המשרד לשירותי הדת
               </a>
+              {fromLocal && <span> (עותק שמור במכשיר; לא ניתן לטעון מידע מהשרת)</span>}
             </>
           )}
-          {fromLocal && <span> (עותק שמור במכשיר; לא ניתן לטעון מידע מהשרת)</span>}
           <p className={styles.cityHelp}>
             ארבע הערים הקבועות הן ממשרד הדתות (ועם גיבוי אוטומטי מ־
             <a href="https://www.hebcal.com/" target="_blank" rel="noopener noreferrer">
